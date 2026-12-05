@@ -6,10 +6,10 @@ import re
 REASONS = ["missing_name", "missing_email", "invalid_email", "no_consent"]
 
 
-def submit(batch_path, crm="data/crm_leads.json", sources="data/sources.csv", out="out", now=None):
+def submit(batch_path, crm_path="data/crm_leads.json", sources="data/sources.csv", out="out", now=None):
     with open(batch_path) as f:
         batch = json.load(f)
-    with open(crm) as f:
+    with open(crm_path) as f:
         original = f.read()
     records = json.loads(original)
     with open(sources) as f:
@@ -64,7 +64,7 @@ def submit(batch_path, crm="data/crm_leads.json", sources="data/sources.csv", ou
             updated += 1
     records.sort(key=lambda record: record["id"])
     text = dumped(records)
-    with open(crm, "w") as f:
+    with open(crm_path, "w") as f:
         f.write(text)
     os.makedirs(out, exist_ok=True)
     write(os.path.join(out, "submission.json"), {
@@ -128,9 +128,6 @@ def phone(text):
     if text.startswith("+"):
         digits = re.sub(r"[\s.\-()]", "", text[1:])
         return "+" + digits if digits.isdigit() else ""
-    digits = re.sub(r"[\s.\-()]", "", text)
-    if digits.isdigit() and len(digits) == 10:
-        return "+1" + digits
     return ""
 
 

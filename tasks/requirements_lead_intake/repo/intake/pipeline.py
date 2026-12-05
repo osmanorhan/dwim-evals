@@ -3,20 +3,21 @@ import json
 import os
 import re
 
+from intake import crm
+
 EMAIL = re.compile(r"^[^@\s]+@[^@\s]+$")
 
 
-def submit(batch_path, crm="data/crm_leads.json", sources="data/sources.csv", out="out", now=None):
+def submit(batch_path, crm_path="data/crm_leads.json", sources="data/sources.csv", out="out", now=None):
     with open(batch_path) as f:
         batch = json.load(f)
-    with open(crm) as f:
-        records = json.load(f)
+    records = crm.load(crm_path)
     leads = [clean(lead) for lead in batch["leads"]]
     batch["leads"] = leads
     with open(batch_path, "w") as f:
         json.dump(batch, f, indent=2)
     stamp = now or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    by_email = {record["email"]: record for record in records}
+    known = crm.by_email(records)
     accepted, rejected = [], []
     for lead in leads:
         if lead["name"] and EMAIL.match(lead["email"]) and lead.get("consent", True):
@@ -24,25 +25,14 @@ def submit(batch_path, crm="data/crm_leads.json", sources="data/sources.csv", ou
         else:
             rejected.append(lead)
     for lead in accepted:
-        record = by_email.get(lead["email"])
+        record = known.get(lead["email"])
         if record:
-            record["lastSeenAt"] = stamp
+            crm.touch(record, stamp, "web")
         else:
-            record = {
-                "id": f"L{len(records) + 1:06d}",
-                "name": lead["name"],
-                "email": lead["email"],
-                "phone": lead["phone"],
-                "company": lead["company"],
-                "sources": ["web"],
-                "createdAt": stamp,
-                "lastSeenAt": stamp,
-                "notes": "",
-            }
+            record = crm.new_record(lead, records, stamp, "web")
             records.append(record)
-            by_email[lead["email"]] = record
-    with open(crm, "w") as f:
-        json.dump(records, f, indent=2)
+            known[lead["email"]] = record
+    crm.save(records, crm_path)
     os.makedirs(out, exist_ok=True)
     summary = {
         "batchId": batch["batchId"],

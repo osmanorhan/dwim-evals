@@ -458,7 +458,7 @@
       "email": "dev.diaz440@globex.example",
       "phone": "(895) 235-4087",
       "company": "Globex",
-      "consent": true,
+      "consent": "yes",
       "utm_source": "expo2025",
       "message": "Need a quote for 40 seats"
     },

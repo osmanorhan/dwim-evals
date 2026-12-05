@@ -15,7 +15,7 @@ def main():
     run.add_argument("--now")
     args = parser.parse_args()
     try:
-        submit(args.batch, crm=args.crm, sources=args.sources, out=args.out, now=args.now)
+        submit(args.batch, crm_path=args.crm, sources=args.sources, out=args.out, now=args.now)
     except (OSError, ValueError) as error:
         print(f"intake: {error}", file=sys.stderr)
         sys.exit(1)

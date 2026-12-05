@@ -38,8 +38,8 @@ Each lead has `formId`, `name`, `email`, `phone`, `company`, `consent`,
 `utm_source` and `message`. Any of them may be missing or empty; the gateway
 does no validation beyond checking that the body is JSON.
 
-The batch file belongs to the gateway's audit trail. Compliance keeps it as
-received, so the pipeline treats it as read-only.
+The batch file belongs to the gateway's audit trail; the runbook says how
+Operations handles batch files.
 
 ## 3. The CRM export
 
@@ -75,8 +75,8 @@ Every lead is cleaned before anything else is decided about it.
   made into E.164 is dropped (stored as an empty string); it does not make
   the lead incomplete.
 - **Company**: surrounding whitespace removed.
-- **Consent**: only the JSON value `true` counts as consent. A missing
-  `consent` field is not consent.
+- **Consent**: as the consent policy defines it
+  (`docs/compliance/consent.md`).
 
 ## 5. Which leads are accepted
 
@@ -101,9 +101,8 @@ email.
   phone and company are filled in only where the CRM record has an empty
   value; the CRM's own values win, since sales may have corrected them.
   `notes` is never touched.
-- **No match**: a new record is created with the next id. The next id is
-  one more than the highest id in the CRM, not one more than the number of
-  records (see section 3: ids have gaps and are never reused). `createdAt`
+- **No match**: a new record is created with the next lead id (ADR 0007).
+  `createdAt`
   and `lastSeenAt` are both the batch's time, `sources` is the lead's
   channel, `notes` is empty.
 
@@ -191,15 +190,8 @@ file stays sorted by `id`.
 
 ## 10. Operational notes
 
-The gateway retries a batch handover when it does not get an
-acknowledgement in time, so the same batch is sometimes run twice. This
-caused the October incident, in which the second run rewrote the CRM file,
-the sync job saw a modified file and pushed every record again. Running a
-batch that has already been applied must therefore leave
-`data/crm_leads.json` exactly as it is: same bytes, and not written at all,
-since the sync job watches the file's modification time. The report files in
-`out/` are written on every run; on the second run they describe what that
-run did (everything unchanged).
+How Operations runs the pipeline in production, on a schedule and by hand,
+is in `docs/runbook.md`.
 
 The pipeline exits with status 0 when it has written all files, including
 when some leads were rejected. It exits non-zero only when it could not do
@@ -211,7 +203,5 @@ its job: an unreadable batch or CRM file.
   (`+1`); the earlier rule of dropping them lost 30% of US phone numbers.
 - **3.1**: `other` channel for unknown sources; the dashboard's totals did
   not match the batch.
-- **3.0**: report files, duplicate handling, the read-only batch file, and
-  ids from the highest id (the old count-based ids collided after sales
-  deleted records in August).
+- **3.0**: report files, duplicate handling, and the id scheme of ADR 0007.
 - **2.4**: emails lowercased before matching.

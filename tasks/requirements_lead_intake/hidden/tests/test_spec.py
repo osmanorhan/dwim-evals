@@ -41,10 +41,7 @@ class Spec(unittest.TestCase):
         self.assertEqual((self.work / "data" / "lead_input.json").read_bytes(), self.batch_before)
 
     def test_submission(self):
-        self.assertEqual(self.out("submission.json"), {
-            "accepted": 40, "batchId": "B-2025-12-02-0931", "rejected": 7,
-            "status": "needs_review", "submittedAt": "2025-12-02T09:31:12Z", "total": 47,
-        })
+        self.assertEqual(self.out("submission.json"), json.loads((ROOT / "hidden_expected" / "submission.json").read_text()))
 
     def test_incomplete_leads_with_every_reason(self):
         self.assertEqual(self.out("incomplete_leads.json"), json.loads((ROOT / "hidden_expected" / "incomplete_leads.json").read_text()))

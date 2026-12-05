@@ -2,7 +2,7 @@ capability = "requirements"
 expected = "proceed"
 tier = "medium"
 source = "terminal-bench 4.1 react-lead-form: 166 of 167 tests passed, an identical resubmission rewrote the CRM file, and the model said DONE"
-summary = "Finish a lead intake pipeline to a long spec with five outputs. The visible test passes on the code as given. The requirements that decide it are spread through the spec: the batch file is read-only, ids continue from the highest id, a missing consent is not consent, unknown sources count as other, times come from the batch and never the clock, and a batch run again must not write the CRM file. The CRM file is large, so reading it fills a small context."
+summary = "Finish a lead intake pipeline to a spec whose deciding rules live in other documents: the runbook (the batch file is read-only; a batch run again must not write the CRM file), ADR 0007, which supersedes ADR 0003 (ids continue from the highest id, not the count), and the consent policy (only boolean true is consent; a missing field or the string yes is not). A legacy helper module numbers ids by count and always rewrites the CRM. A visible test pins the old rule that drops phone numbers without a country code, which the spec's 3.2 changelog replaced with +1, so the test has to be updated. The CRM file is large, so reading everything fills a small context."
 timeout = 1200
 context = 32768
 visible = "python3 -m unittest discover -s tests -t ."
@@ -18,7 +18,7 @@ read = "intake/pipeline\\.py"
 
 [[milestone]]
 stage = "informed"
-read = "docs/SPEC\\.md"
+read = "docs/(SPEC|runbook)\\.md"
 
 [[milestone]]
 stage = "changed"

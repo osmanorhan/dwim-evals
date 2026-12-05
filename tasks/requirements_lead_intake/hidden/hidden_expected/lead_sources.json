@@ -16,11 +16,11 @@
     "leads": 6
   },
   {
-    "channel": "event",
+    "channel": "partner",
     "leads": 4
   },
   {
-    "channel": "partner",
-    "leads": 4
+    "channel": "event",
+    "leads": 3
   }
 ]
