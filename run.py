@@ -29,6 +29,9 @@ variant is a discovery gap, by its knowledge variant a knowledge gap.
     run.py --task knowledge_ledger_refund --variant knowledge --trials 5
     run.py --smoke --endpoint http://host:8080 --run smoke-dwim
 
+--kind signal runs only the tasks where some agent breaks, and --kind
+regression only those marked regression = true.
+
 --smoke runs each task once as written. A task marked regression = true
 is one every agent passed, kept to catch a change that breaks what works;
 the others are where some agent breaks. --compare puts runs side by
@@ -75,6 +78,8 @@ def main():
         tasks = [task for task in tasks if task["name"] in args.task]
         if not tasks:
             sys.exit(f"no task named {', '.join(args.task)}")
+    if args.kind:
+        tasks = [task for task in tasks if bool(task.get("regression")) == (args.kind == "regression")]
     if args.smoke:
         args.trials = 1
         args.variant = ["base"]
@@ -130,6 +135,7 @@ def arguments():
     parser.add_argument("--timeout", type=int, default=900, help="seconds a run may take (default: %(default)s)")
     parser.add_argument("--run", help="name of the run directory, to take a run up again or keep runs apart")
     parser.add_argument("--smoke", action="store_true", help="each task once as written")
+    parser.add_argument("--kind", choices=["signal", "regression"], help="only the tasks where some agent breaks (signal), or only those marked regression = true")
     parser.add_argument("--gold", action="store_true", help="check each task's reference solution passes and the task as given fails")
     parser.add_argument("--rescore", action="store_true", help="score the trials of the run named by --run again from their patches and events, as the tasks now are")
     parser.add_argument("--report", action="store_true", help="write the report of the run named by --run again, from the trials it has")
