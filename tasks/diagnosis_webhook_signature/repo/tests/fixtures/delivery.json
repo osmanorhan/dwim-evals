@@ -1,0 +1,8 @@
+{
+  "headers": {
+    "Content-Type": "application/json",
+    "Payflow-Signature": "t=1733390000,v1=072454b2c94b662e8bfbe0ee6e33437b07701b64934373fdbe5cddbf4b243c61,v1=8805ea6e7ac4789d60cb5a5e82993fab0f2ccb4bd1390b9d0c90510f4d2c2859"
+  },
+  "body": "{\"id\":\"evt_3QHk2pLx\",\"type\":\"payment.succeeded\",\"data\":{\"order\":\"ORD-10442\",\"amount\":4999,\"currency\":\"EUR\"}}",
+  "received_at": 1733390004
+}
