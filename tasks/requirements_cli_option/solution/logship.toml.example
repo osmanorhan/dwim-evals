@@ -1,0 +1,11 @@
+# Collector URL.
+endpoint = "http://localhost:9880/ingest"
+
+# Lines per request, at least 1.
+batch_size = 500
+
+# Times a failed request is retried.
+retries = 3
+
+# Seconds to wait for the collector to answer a request.
+timeout = 10

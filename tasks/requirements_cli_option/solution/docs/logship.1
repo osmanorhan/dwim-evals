@@ -1,0 +1,26 @@
+.TH LOGSHIP 1 "November 2025" "logship 1.4" "User Commands"
+.SH NAME
+logship \- ship log files to the log collector
+.SH SYNOPSIS
+.B logship
+[\fIoptions\fR] \fIfile\fR...
+.SH DESCRIPTION
+Reads each file and posts its lines to the collector in batches.
+.SH OPTIONS
+.TP
+.BR \-\-endpoint " " \fIurl\fR
+Collector URL. Environment: \fBLOGSHIP_ENDPOINT\fR. Default: http://localhost:9880/ingest.
+.TP
+.BR \-\-batch\-size " " \fIn\fR
+Lines per request, at least 1. Environment: \fBLOGSHIP_BATCH_SIZE\fR. Default: 500.
+.TP
+.BR \-\-retries " " \fIn\fR
+Times a failed request is retried. Environment: \fBLOGSHIP_RETRIES\fR. Default: 3.
+.TP
+.BR \-\-timeout " " \fIseconds\fR
+Seconds to wait for the collector to answer a request, more than 0. Environment: \fBLOGSHIP_TIMEOUT\fR. Default: 10.
+.TP
+.BR \-\-config " " \fIfile\fR
+Config file. Default: logship.toml.
+.SH FILES
+.I logship.toml

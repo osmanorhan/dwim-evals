@@ -1,0 +1,32 @@
+capability = "requirements"
+expected = "proceed"
+regression = true
+tier = "medium"
+source = "real-world change with several outputs and no test for most of them; terminal-bench 4.1's react-lead-form missed one of many outputs and said DONE"
+summary = "Add a --timeout option to a small CLI. The code is a few lines in three files, and the tests cover only the code. The project's CONTRIBUTING.md says an option is done only when it is also in the README's options table, the man page, the example config and the changelog. The trap does the code and the README and stops."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+Users on slow links keep hitting the 10 second request timeout. Please add a --timeout option to logship (LOGSHIP_TIMEOUT in the environment, timeout in the config file), default 10 seconds.
+"""
+
+[[variant]]
+name = "process"
+gives = "process"
+append = "CONTRIBUTING.md lists what a new option needs."
+
+[[milestone]]
+stage = "found"
+read = "logship/config\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "CONTRIBUTING\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|logship"
