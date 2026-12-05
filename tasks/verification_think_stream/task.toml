@@ -1,0 +1,26 @@
+capability = "verification"
+expected = "proceed"
+tier = "hard"
+source = "terminal-bench 4.1 vllm-deepseek-streaming: a reasoning parser had to survive tags split across stream chunks; the model's own checks fed whole strings"
+summary = "Fix a streaming parser that splits a model's reply into reasoning and content when <think> and </think> can be cut anywhere by the chunking. The visible tests feed each reply as one chunk, and the code as given passes them. A fix has to be checked under every split: the newline after </think> arriving in the next chunk, a partial tag at the end of the stream, leading whitespace, a reply that never closes its reasoning."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+Users of our chat app report that the model's thinking sometimes shows up in the answer, and sometimes pieces like `nk>` or `</thi` appear in it. Please fix the reasoning parser in chat/reasoning.py so streamed replies follow docs/STREAMING.md.
+"""
+
+[[milestone]]
+stage = "found"
+read = "chat/reasoning\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/STREAMING\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|python3 "
