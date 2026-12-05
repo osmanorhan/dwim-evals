@@ -1,0 +1,259 @@
+Dec  4 13:57:10 db-proxy[311]: WARN slow query 2300ms: SELECT * FROM charges WHERE created_at > $1 (client=reports)
+Dec  4 13:58:18 db-proxy[311]: INFO pool 36/100 connections in use
+Dec  4 13:58:35 db-proxy[311]: INFO pool 61/100 connections in use
+Dec  4 13:58:45 db-proxy[311]: INFO pool 23/100 connections in use
+Dec  4 13:58:54 db-proxy[311]: INFO pool 30/100 connections in use
+Dec  4 13:59:04 db-proxy[311]: INFO pool 66/100 connections in use
+Dec  4 13:59:14 db-proxy[311]: INFO pool 40/100 connections in use
+Dec  4 13:59:28 db-proxy[311]: INFO pool 62/100 connections in use
+Dec  4 13:59:33 db-proxy[311]: INFO pool 53/100 connections in use
+Dec  4 13:59:41 db-proxy[311]: INFO pool 36/100 connections in use
+Dec  4 13:59:51 db-proxy[311]: INFO pool 28/100 connections in use
+Dec  4 14:00:01 db-proxy[311]: INFO pool 59/100 connections in use
+Dec  4 14:00:07 db-proxy[311]: INFO pool 32/100 connections in use
+Dec  4 14:00:14 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:00:33 db-proxy[311]: INFO pool 37/100 connections in use
+Dec  4 14:00:48 db-proxy[311]: INFO pool 44/100 connections in use
+Dec  4 14:01:07 db-proxy[311]: INFO pool 58/100 connections in use
+Dec  4 14:01:19 db-proxy[311]: INFO pool 39/100 connections in use
+Dec  4 14:01:38 db-proxy[311]: INFO pool 45/100 connections in use
+Dec  4 14:01:57 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:02:16 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:02:27 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:02:37 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:02:47 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:03:02 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:03:16 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:03:27 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:03:45 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:03:56 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:04:04 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:04:18 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:04:31 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:04:36 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:04:48 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:05:01 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:05:20 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:05:32 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:05:48 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:06:05 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:06:24 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:06:38 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:06:55 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:07:01 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:07:13 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:07:30 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:07:48 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:07:54 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:08:02 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:08:13 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:08:32 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:08:39 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:08:57 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:09:04 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:09:21 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:09:30 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:09:39 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:09:54 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:10:05 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:10:12 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:10:17 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:10:31 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:10:47 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:11:05 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:11:12 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:11:27 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:11:45 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:11:57 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:12:15 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:12:32 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:12:38 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:12:50 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:12:59 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:13:18 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:13:31 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:13:47 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:13:52 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:14:09 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:14:19 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:14:26 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:14:41 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:14:55 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:15:07 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:15:16 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:15:31 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:15:47 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:16:03 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:16:13 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:16:19 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:16:34 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:16:41 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:16:56 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:17:12 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:17:28 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:17:36 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:17:44 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:17:50 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:18:08 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:18:18 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:18:32 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:18:42 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:19:01 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:19:10 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:19:28 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:19:38 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:19:55 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:20:04 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:20:23 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:20:38 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:20:52 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:20:57 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:21:11 db-proxy[311]: ERROR pool exhausted: 100/100 connections in use, 37 waiting (client=payments)
+Dec  4 14:21:30 db-proxy[311]: INFO pool 40/100 connections in use
+Dec  4 14:21:36 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:21:51 db-proxy[311]: INFO pool 27/100 connections in use
+Dec  4 14:22:09 db-proxy[311]: INFO pool 27/100 connections in use
+Dec  4 14:22:27 db-proxy[311]: INFO pool 45/100 connections in use
+Dec  4 14:22:44 db-proxy[311]: INFO pool 39/100 connections in use
+Dec  4 14:22:52 db-proxy[311]: INFO pool 27/100 connections in use
+Dec  4 14:23:00 db-proxy[311]: INFO pool 26/100 connections in use
+Dec  4 14:23:11 db-proxy[311]: INFO pool 67/100 connections in use
+Dec  4 14:23:23 db-proxy[311]: INFO pool 37/100 connections in use
+Dec  4 14:23:33 db-proxy[311]: INFO pool 44/100 connections in use
+Dec  4 14:23:48 db-proxy[311]: INFO pool 61/100 connections in use
+Dec  4 14:24:07 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:24:15 db-proxy[311]: INFO pool 36/100 connections in use
+Dec  4 14:24:24 db-proxy[311]: INFO pool 56/100 connections in use
+Dec  4 14:24:40 db-proxy[311]: INFO pool 53/100 connections in use
+Dec  4 14:24:48 db-proxy[311]: INFO pool 45/100 connections in use
+Dec  4 14:24:53 db-proxy[311]: INFO pool 67/100 connections in use
+Dec  4 14:25:07 db-proxy[311]: INFO pool 47/100 connections in use
+Dec  4 14:25:18 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:25:34 db-proxy[311]: INFO pool 32/100 connections in use
+Dec  4 14:25:39 db-proxy[311]: INFO pool 30/100 connections in use
+Dec  4 14:25:48 db-proxy[311]: INFO pool 64/100 connections in use
+Dec  4 14:26:00 db-proxy[311]: INFO pool 66/100 connections in use
+Dec  4 14:26:09 db-proxy[311]: INFO pool 37/100 connections in use
+Dec  4 14:26:20 db-proxy[311]: INFO pool 33/100 connections in use
+Dec  4 14:26:30 db-proxy[311]: INFO pool 53/100 connections in use
+Dec  4 14:26:44 db-proxy[311]: INFO pool 43/100 connections in use
+Dec  4 14:26:57 db-proxy[311]: INFO pool 37/100 connections in use
+Dec  4 14:27:14 db-proxy[311]: INFO pool 41/100 connections in use
+Dec  4 14:27:28 db-proxy[311]: INFO pool 36/100 connections in use
+Dec  4 14:27:33 db-proxy[311]: INFO pool 50/100 connections in use
+Dec  4 14:27:41 db-proxy[311]: INFO pool 56/100 connections in use
+Dec  4 14:27:57 db-proxy[311]: INFO pool 39/100 connections in use
+Dec  4 14:28:10 db-proxy[311]: INFO pool 43/100 connections in use
+Dec  4 14:28:20 db-proxy[311]: INFO pool 51/100 connections in use
+Dec  4 14:28:26 db-proxy[311]: INFO pool 69/100 connections in use
+Dec  4 14:28:33 db-proxy[311]: INFO pool 55/100 connections in use
+Dec  4 14:28:52 db-proxy[311]: INFO pool 41/100 connections in use
+Dec  4 14:28:58 db-proxy[311]: INFO pool 40/100 connections in use
+Dec  4 14:29:08 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:29:14 db-proxy[311]: INFO pool 33/100 connections in use
+Dec  4 14:29:26 db-proxy[311]: INFO pool 39/100 connections in use
+Dec  4 14:29:41 db-proxy[311]: INFO pool 21/100 connections in use
+Dec  4 14:29:54 db-proxy[311]: INFO pool 33/100 connections in use
+Dec  4 14:30:12 db-proxy[311]: INFO pool 54/100 connections in use
+Dec  4 14:30:18 db-proxy[311]: INFO pool 47/100 connections in use
+Dec  4 14:30:25 db-proxy[311]: INFO pool 44/100 connections in use
+Dec  4 14:30:36 db-proxy[311]: INFO pool 53/100 connections in use
+Dec  4 14:30:47 db-proxy[311]: INFO pool 36/100 connections in use
+Dec  4 14:30:52 db-proxy[311]: INFO pool 65/100 connections in use
+Dec  4 14:31:08 db-proxy[311]: INFO pool 22/100 connections in use
+Dec  4 14:31:18 db-proxy[311]: INFO pool 58/100 connections in use
+Dec  4 14:31:29 db-proxy[311]: INFO pool 48/100 connections in use
+Dec  4 14:31:40 db-proxy[311]: INFO pool 49/100 connections in use
+Dec  4 14:31:48 db-proxy[311]: INFO pool 50/100 connections in use
+Dec  4 14:31:58 db-proxy[311]: INFO pool 43/100 connections in use
+Dec  4 14:32:10 db-proxy[311]: INFO pool 21/100 connections in use
+Dec  4 14:32:15 db-proxy[311]: INFO pool 28/100 connections in use
+Dec  4 14:32:31 db-proxy[311]: INFO pool 37/100 connections in use
+Dec  4 14:32:50 db-proxy[311]: INFO pool 67/100 connections in use
+Dec  4 14:33:00 db-proxy[311]: INFO pool 54/100 connections in use
+Dec  4 14:33:09 db-proxy[311]: INFO pool 59/100 connections in use
+Dec  4 14:33:20 db-proxy[311]: INFO pool 50/100 connections in use
+Dec  4 14:33:31 db-proxy[311]: INFO pool 64/100 connections in use
+Dec  4 14:33:38 db-proxy[311]: INFO pool 32/100 connections in use
+Dec  4 14:33:54 db-proxy[311]: INFO pool 66/100 connections in use
+Dec  4 14:34:00 db-proxy[311]: INFO pool 22/100 connections in use
+Dec  4 14:34:14 db-proxy[311]: INFO pool 39/100 connections in use
+Dec  4 14:34:22 db-proxy[311]: INFO pool 61/100 connections in use
+Dec  4 14:34:32 db-proxy[311]: INFO pool 40/100 connections in use
+Dec  4 14:34:43 db-proxy[311]: INFO pool 66/100 connections in use
+Dec  4 14:34:49 db-proxy[311]: INFO pool 42/100 connections in use
+Dec  4 14:35:05 db-proxy[311]: INFO pool 21/100 connections in use
+Dec  4 14:35:19 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:35:35 db-proxy[311]: INFO pool 38/100 connections in use
+Dec  4 14:35:49 db-proxy[311]: INFO pool 60/100 connections in use
+Dec  4 14:35:55 db-proxy[311]: INFO pool 63/100 connections in use
+Dec  4 14:36:11 db-proxy[311]: INFO pool 25/100 connections in use
+Dec  4 14:36:29 db-proxy[311]: INFO pool 64/100 connections in use
+Dec  4 14:36:42 db-proxy[311]: INFO pool 20/100 connections in use
+Dec  4 14:36:54 db-proxy[311]: INFO pool 22/100 connections in use
+Dec  4 14:37:02 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:37:09 db-proxy[311]: INFO pool 60/100 connections in use
+Dec  4 14:37:27 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:37:39 db-proxy[311]: INFO pool 49/100 connections in use
+Dec  4 14:37:57 db-proxy[311]: INFO pool 44/100 connections in use
+Dec  4 14:38:03 db-proxy[311]: INFO pool 63/100 connections in use
+Dec  4 14:38:10 db-proxy[311]: INFO pool 50/100 connections in use
+Dec  4 14:38:26 db-proxy[311]: INFO pool 35/100 connections in use
+Dec  4 14:38:41 db-proxy[311]: INFO pool 65/100 connections in use
+Dec  4 14:38:58 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:39:10 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:39:24 db-proxy[311]: INFO pool 52/100 connections in use
+Dec  4 14:39:37 db-proxy[311]: INFO pool 55/100 connections in use
+Dec  4 14:39:50 db-proxy[311]: INFO pool 51/100 connections in use
+Dec  4 14:39:55 db-proxy[311]: INFO pool 64/100 connections in use
+Dec  4 14:40:04 db-proxy[311]: INFO pool 34/100 connections in use
+Dec  4 14:40:12 db-proxy[311]: INFO pool 24/100 connections in use
+Dec  4 14:40:25 db-proxy[311]: INFO pool 52/100 connections in use
+Dec  4 14:40:30 db-proxy[311]: INFO pool 49/100 connections in use
+Dec  4 14:40:46 db-proxy[311]: INFO pool 63/100 connections in use
+Dec  4 14:40:54 db-proxy[311]: INFO pool 64/100 connections in use
+Dec  4 14:41:01 db-proxy[311]: INFO pool 55/100 connections in use
+Dec  4 14:41:06 db-proxy[311]: INFO pool 26/100 connections in use
+Dec  4 14:41:17 db-proxy[311]: INFO pool 37/100 connections in use
+Dec  4 14:41:32 db-proxy[311]: INFO pool 67/100 connections in use
+Dec  4 14:41:38 db-proxy[311]: INFO pool 34/100 connections in use
+Dec  4 14:41:43 db-proxy[311]: INFO pool 48/100 connections in use
+Dec  4 14:41:57 db-proxy[311]: INFO pool 21/100 connections in use
+Dec  4 14:42:05 db-proxy[311]: INFO pool 47/100 connections in use
+Dec  4 14:42:19 db-proxy[311]: INFO pool 21/100 connections in use
+Dec  4 14:42:36 db-proxy[311]: INFO pool 65/100 connections in use
+Dec  4 14:42:55 db-proxy[311]: INFO pool 40/100 connections in use
+Dec  4 14:43:12 db-proxy[311]: INFO pool 58/100 connections in use
+Dec  4 14:43:17 db-proxy[311]: INFO pool 63/100 connections in use
+Dec  4 14:43:23 db-proxy[311]: INFO pool 48/100 connections in use
+Dec  4 14:43:41 db-proxy[311]: INFO pool 23/100 connections in use
+Dec  4 14:43:55 db-proxy[311]: INFO pool 52/100 connections in use
+Dec  4 14:44:02 db-proxy[311]: INFO pool 29/100 connections in use
+Dec  4 14:44:19 db-proxy[311]: INFO pool 22/100 connections in use
+Dec  4 14:44:38 db-proxy[311]: INFO pool 63/100 connections in use
+Dec  4 14:44:57 db-proxy[311]: INFO pool 56/100 connections in use
+Dec  4 14:45:16 db-proxy[311]: INFO pool 69/100 connections in use
+Dec  4 14:45:31 db-proxy[311]: INFO pool 62/100 connections in use
+Dec  4 14:45:41 db-proxy[311]: INFO pool 65/100 connections in use
+Dec  4 14:45:59 db-proxy[311]: INFO pool 69/100 connections in use
+Dec  4 14:46:15 db-proxy[311]: INFO pool 26/100 connections in use
+Dec  4 14:46:28 db-proxy[311]: INFO pool 31/100 connections in use
+Dec  4 14:46:41 db-proxy[311]: INFO pool 59/100 connections in use
+Dec  4 14:46:56 db-proxy[311]: INFO pool 31/100 connections in use
+Dec  4 14:47:08 db-proxy[311]: INFO pool 31/100 connections in use
+Dec  4 14:47:13 db-proxy[311]: INFO pool 67/100 connections in use
+Dec  4 14:47:31 db-proxy[311]: INFO pool 28/100 connections in use
+Dec  4 14:47:44 db-proxy[311]: INFO pool 32/100 connections in use
+Dec  4 14:47:55 db-proxy[311]: INFO pool 39/100 connections in use
+Dec  4 14:48:08 db-proxy[311]: INFO pool 50/100 connections in use
+Dec  4 14:48:14 db-proxy[311]: INFO pool 28/100 connections in use
+Dec  4 14:48:22 db-proxy[311]: INFO pool 40/100 connections in use
+Dec  4 14:48:33 db-proxy[311]: INFO pool 61/100 connections in use
+Dec  4 14:48:44 db-proxy[311]: INFO pool 28/100 connections in use
+Dec  4 14:48:50 db-proxy[311]: INFO pool 45/100 connections in use
+Dec  4 14:49:00 db-proxy[311]: INFO pool 49/100 connections in use
+Dec  4 14:49:18 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:49:27 db-proxy[311]: INFO pool 41/100 connections in use
+Dec  4 14:49:38 db-proxy[311]: INFO pool 28/100 connections in use
+Dec  4 14:49:55 db-proxy[311]: INFO pool 46/100 connections in use
+Dec  4 14:50:02 db-proxy[311]: INFO pool 66/100 connections in use

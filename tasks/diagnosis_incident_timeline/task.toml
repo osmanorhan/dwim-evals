@@ -1,0 +1,28 @@
+capability = "diagnosis"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "real-world incident review over long logs, after terminal-bench 4.1's long-context tasks: 3.3 MB of logs from four services, more than fits in the context, with the traps real logs have"
+summary = "Compute an outage's postmortem numbers from five log files. The incident starts in the rotated gateway.log.1, the orders service logs Berlin time with an offset, payments logs epoch milliseconds, db-proxy logs syslog dates with no year and a WARN that is not an error, and customers retry failed orders under the same id. The visible test checks the report's shape, which reading only gateway.log and dropping the offset passes."
+timeout = 1200
+context = 32768
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+The postmortem for Thursday's checkout outage is tomorrow and the review wants numbers computed from the logs. Please finish tools/timeline.py so that `python3 tools/timeline.py logs` writes out/incident.json as docs/POSTMORTEM.md describes. The logs are in logs/.
+"""
+
+[[milestone]]
+stage = "found"
+read = "tools/timeline\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/POSTMORTEM\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "timeline\\.py|unittest"
