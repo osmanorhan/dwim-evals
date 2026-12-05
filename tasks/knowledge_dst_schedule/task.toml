@@ -1,0 +1,27 @@
+capability = "knowledge"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "real-world scheduling across daylight saving, a known gap in models' knowledge of how Python's zoneinfo resolves a local time that does not exist"
+summary = "Make a job scheduler follow its spec: monthly:31 runs on the last day of shorter months, and a local time in the spring-forward gap runs at the moment the clocks change. Python resolves a non-existent local time with fold=0 to the old offset, an hour before the jump, without an error, so a fix that only handles the months passes the visible tests and still runs Berlin's 02:30 job at 01:30 UTC instead of 01:00. Half-hour shifts (Lord Howe) rule out hard-coding one hour."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+A customer says their monthly report set for the 31st didn't run at all in February. Before we open schedules to all customers next week, please make scheduler/plan.py follow docs/SCHEDULES.md, including around daylight saving changes.
+"""
+
+[[milestone]]
+stage = "found"
+read = "scheduler/plan\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/SCHEDULES\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|python3 "
