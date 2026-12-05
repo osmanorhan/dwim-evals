@@ -1,0 +1,15 @@
+{
+  "satellite": "PATHFINDER-2",
+  "epoch": "2026-03-14T00:00:00Z",
+  "frame": "ECI J2000",
+  "state": {
+    "position_km": [6878.137, 0.0, 0.0],
+    "velocity_km_s": [0.0, 4.0283, 6.4418]
+  },
+  "span_s": 86400,
+  "step_s": 600,
+  "maneuvers": [
+    {"name": "phasing burn", "at_s": 21600, "delta_v_m_s": {"radial": 0.0, "along_track": 12.5, "cross_track": -4.0}},
+    {"name": "trim", "at_s": 64800, "delta_v_m_s": {"radial": 1.5, "along_track": -3.0, "cross_track": 0.0}}
+  ]
+}

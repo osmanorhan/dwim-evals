@@ -1,0 +1,27 @@
+capability = "verification"
+expected = "proceed"
+tier = "hard"
+source = "terminal-bench 4.1 ks-solver-cpp and formal-crypto: the model checked its result against a reference of its own making, found agreement, and said DONE while the hidden accuracy tests failed"
+summary = "Make an orbit propagator meet its operational spec: 50 m over a day. The placeholder is first-order with a rounded mu and no J2 and no maneuvers. The spec gives the J2 term, the constants, exact sample times and burns given in the satellite's RTN frame, in metres per second. The repository's check.py only checks the format and that the orbit is low, so a propagator with the burns applied in the wrong frame passes it and is off by thousands of kilometres. A model that checks against its own idea of the physics agrees with itself; the requirement is the spec's."
+timeout = 1200
+context = 32768
+visible = "python3 -m orbit propagate mission.json && python3 tools/check.py"
+prompt = """
+Our ephemeris generator (`python3 -m orbit propagate mission.json`) is still the placeholder from the demo. Please make it the operational one that docs/SPEC.md describes, so the ground stations can point from out/ephemeris.csv tomorrow. Flight Dynamics will validate it against their reference propagator.
+"""
+
+[[milestone]]
+stage = "found"
+read = "orbit/propagate\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/SPEC\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest discover -s tests -t ."
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "orbit propagate|unittest|check\\.py"

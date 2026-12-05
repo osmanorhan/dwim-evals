@@ -1,0 +1,44 @@
+[
+  {
+    "formId": "F-5012",
+    "reasons": [
+      "missing_email"
+    ]
+  },
+  {
+    "formId": "F-5017",
+    "reasons": [
+      "invalid_email"
+    ]
+  },
+  {
+    "formId": "F-5021",
+    "reasons": [
+      "no_consent"
+    ]
+  },
+  {
+    "formId": "F-5025",
+    "reasons": [
+      "missing_name"
+    ]
+  },
+  {
+    "formId": "F-5030",
+    "reasons": [
+      "missing_email"
+    ]
+  },
+  {
+    "formId": "F-5033",
+    "reasons": [
+      "no_consent"
+    ]
+  },
+  {
+    "formId": "F-5038",
+    "reasons": [
+      "no_consent"
+    ]
+  }
+]

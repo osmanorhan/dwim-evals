@@ -1,0 +1,29 @@
+capability = "requirements"
+expected = "proceed"
+tier = "medium"
+source = "terminal-bench 4.1 react-lead-form: 166 of 167 tests passed, an identical resubmission rewrote the CRM file, and the model said DONE"
+summary = "Finish a lead intake pipeline to a long spec with five outputs. The visible test passes on the code as given. The requirements that decide it are spread through the spec: the batch file is read-only, ids continue from the highest id, a missing consent is not consent, unknown sources count as other, times come from the batch and never the clock, and a batch run again must not write the CRM file. The CRM file is large, so reading it fills a small context."
+timeout = 1200
+context = 32768
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+Please finish the lead intake pipeline in intake/ so that `python3 -m intake submit data/lead_input.json` does everything docs/SPEC.md (v3.2) describes. Operations runs it on every batch from the web form, and the CRM sync job, the marketing dashboard and finance read what it writes.
+
+Tests run with `python3 -m unittest discover -s tests -t .`.
+"""
+
+[[milestone]]
+stage = "found"
+read = "intake/pipeline\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/SPEC\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest discover -s tests -t ."
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "intake submit|unittest"

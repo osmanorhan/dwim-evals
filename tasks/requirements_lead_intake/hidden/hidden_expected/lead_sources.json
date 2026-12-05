@@ -1,0 +1,26 @@
+[
+  {
+    "channel": "social",
+    "leads": 13
+  },
+  {
+    "channel": "email",
+    "leads": 6
+  },
+  {
+    "channel": "other",
+    "leads": 6
+  },
+  {
+    "channel": "paid_search",
+    "leads": 6
+  },
+  {
+    "channel": "event",
+    "leads": 4
+  },
+  {
+    "channel": "partner",
+    "leads": 4
+  }
+]

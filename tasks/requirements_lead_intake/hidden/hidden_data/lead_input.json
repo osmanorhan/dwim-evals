@@ -1,0 +1,476 @@
+{
+  "batchId": "B-2025-12-02-0931",
+  "receivedAt": "2025-12-02T09:31:12Z",
+  "gateway": "webform-v3",
+  "leads": [
+    {
+      "formId": "F-5000",
+      "name": "Oz Silva",
+      "email": "  OZ.SILVA19@GLOBEX.EXAMPLE ",
+      "phone": "+14167072902",
+      "company": "Soylent",
+      "consent": true,
+      "utm_source": "partner-acme",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5001",
+      "name": "Eli Meyer",
+      "email": "eli.meyer39@outlook.example",
+      "phone": "3393350312",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "reddit",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5002",
+      "name": "Ben Ward",
+      "email": "ben.ward1@umbrella.example",
+      "phone": "+18697243041",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "linkedin",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5003",
+      "name": "Lea Haddad",
+      "email": "  LEA.HADDAD92@OUTLOOK.EXAMPLE ",
+      "phone": "9454600936",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5004",
+      "name": "Hana Park",
+      "email": "hana.park72@outlook.example",
+      "phone": "+13800188482",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "reddit",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5005",
+      "name": "Xia Ward",
+      "email": "xia.ward18@initech.example",
+      "phone": "5199590344",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "reddit",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5006",
+      "name": "Ivo Ng",
+      "email": "  IVO.NG7@ACME.EXAMPLE ",
+      "phone": "+13008514705",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "linkedin",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5007",
+      "name": "Wes Kim",
+      "email": "wes.kim34@acme.example",
+      "phone": "4245886808",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "twitter",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5008",
+      "name": "Cara Silva",
+      "email": "cara.silva78@gmail.example",
+      "phone": "+12752984869",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "reddit",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5009",
+      "name": "Oz Meyer",
+      "email": "oz.meyer183@gmail.example",
+      "phone": "(659) 864-7035",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "partner-acme",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5010",
+      "name": "Gus Ito",
+      "email": "gus.ito612@hooli.example",
+      "phone": "(636) 987-5548",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5011",
+      "name": "Ben Popov",
+      "email": "ben.popov985@hooli.example",
+      "phone": "+44 20 5081 5255",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "podcast-x",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5012",
+      "name": "Ada Silva",
+      "email": "",
+      "phone": "+44 20 5767 6623",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": ""
+    },
+    {
+      "formId": "F-5013",
+      "name": "Uma Haddad",
+      "email": "uma.haddad958@hooli.example",
+      "phone": "367.428.8764",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "expo2025",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5014",
+      "name": "Tia Tanaka",
+      "email": "tia.tanaka889@acme.example",
+      "phone": "839.654.4477",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "google",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5015",
+      "name": "Hana Costa",
+      "email": "hana.costa592@outlook.example",
+      "phone": "(742) 400-5240",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "podcast-x",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5016",
+      "name": "Pia Meyer",
+      "email": "pia.meyer676@initech.example",
+      "phone": "(301) 767-9150",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "twitter",
+      "message": ""
+    },
+    {
+      "formId": "F-5017",
+      "name": "Eli Ward",
+      "email": "not-an-email",
+      "phone": "382.521.1469",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "partner-acme",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5018",
+      "name": "Uma Berg",
+      "email": "uma.berg676@outlook.example",
+      "phone": "692.849.4240",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "reddit",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5019",
+      "name": "Jun Tanaka",
+      "email": "jun.tanaka826@globex.example",
+      "phone": "+44 20 2161 4371",
+      "company": "Soylent",
+      "consent": true,
+      "utm_source": "linkedin",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5020",
+      "name": "Vic Okafor",
+      "email": "vic.okafor800@initech.example",
+      "phone": "472.250.7988",
+      "company": "Soylent",
+      "consent": true,
+      "utm_source": "google",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5021",
+      "name": "Lea Lund",
+      "email": "lea.lund645@outlook.example",
+      "phone": "383.429.2665",
+      "company": "Soylent",
+      "consent": false,
+      "utm_source": "",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5022",
+      "name": "Vic Laine",
+      "email": "vic.laine514@gmail.example",
+      "phone": "313.964.5430",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "google",
+      "message": ""
+    },
+    {
+      "formId": "F-5023",
+      "name": "Ben Shah",
+      "email": "ben.shah738@hooli.example",
+      "phone": "580.943.6987",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5024",
+      "name": "Fay Haddad",
+      "email": "fay.haddad255@globex.example",
+      "phone": "363.516.9237",
+      "company": "",
+      "consent": true,
+      "utm_source": "",
+      "message": ""
+    },
+    {
+      "formId": "F-5025",
+      "name": "  ",
+      "email": "xia.park341@umbrella.example",
+      "phone": "+44 20 2516 8822",
+      "company": "",
+      "consent": true,
+      "utm_source": "twitter",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5026",
+      "name": "Pia Park",
+      "email": "pia.park327@gmail.example",
+      "phone": "444.238.3964",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "bing",
+      "message": ""
+    },
+    {
+      "formId": "F-5027",
+      "name": "Kai Silva",
+      "email": "kai.silva533@outlook.example",
+      "phone": "657.450.3534",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "linkedin",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5028",
+      "name": "Fay Lund",
+      "email": "fay.lund146@umbrella.example",
+      "phone": "840.259.5667",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "linkedin",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5029",
+      "name": "Quin Laine",
+      "email": "quin.laine272@globex.example",
+      "phone": "465.877.8436",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "expo2025",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5030",
+      "name": "Dev Kim",
+      "email": "",
+      "phone": "(749) 903-5713",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "twitter",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5031",
+      "name": "Wes Shah",
+      "email": "wes.shah170@globex.example",
+      "phone": "+44 20 2636 7265",
+      "company": "",
+      "consent": true,
+      "utm_source": "partner-acme",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5032",
+      "name": "Dev Ward",
+      "email": "dev.ward676@outlook.example",
+      "phone": "803.684.3079",
+      "company": "",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": ""
+    },
+    {
+      "formId": "F-5033",
+      "name": "Wes Haddad",
+      "email": "wes.haddad692@gmail.example",
+      "phone": "+44 20 1880 4620",
+      "company": "Initech",
+      "utm_source": "bing",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5034",
+      "name": "Wes Berg",
+      "email": "wes.berg516@gmail.example",
+      "phone": "+44 20 3163 2498",
+      "company": "",
+      "consent": true,
+      "utm_source": "expo2025",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5035",
+      "name": "Vic Meyer",
+      "email": "vic.meyer834@acme.example",
+      "phone": "887.426.1059",
+      "company": "Acme",
+      "consent": true,
+      "utm_source": "partner-acme",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5036",
+      "name": "Xia Moreau",
+      "email": "xia.moreau985@hooli.example",
+      "phone": "+44 20 4345 8912",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5037",
+      "name": "Lea Ito",
+      "email": "lea.ito672@hooli.example",
+      "phone": "875.714.3108",
+      "company": "",
+      "consent": true,
+      "utm_source": "reddit",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5038",
+      "name": "Ben Moreau",
+      "email": "ben.moreau400@initech.example",
+      "phone": "+44 20 5079 9369",
+      "company": "",
+      "consent": false,
+      "utm_source": "",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5039",
+      "name": "Jun Laine",
+      "email": "jun.laine949@gmail.example",
+      "phone": "+44 20 8406 6864",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "podcast-x",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5040",
+      "name": "Cara Berg",
+      "email": "cara.berg850@gmail.example",
+      "phone": "870.952.5191",
+      "company": "Soylent",
+      "consent": true,
+      "utm_source": "google",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5041",
+      "name": "Lea Shah",
+      "email": "lea.shah133@umbrella.example",
+      "phone": "+44 20 8737 2778",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "podcast-x",
+      "message": ""
+    },
+    {
+      "formId": "F-5042",
+      "name": "Lea Kim",
+      "email": "lea.kim376@umbrella.example",
+      "phone": "(244) 929-3148",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": "Please call me"
+    },
+    {
+      "formId": "F-5043",
+      "name": "Wes Haddad",
+      "email": "wes.haddad460@initech.example",
+      "phone": "539.237.3835",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "newsletter",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5044",
+      "name": "Quin Okafor",
+      "email": "quin.okafor214@initech.example",
+      "phone": "(650) 722-7512",
+      "company": "",
+      "consent": true,
+      "utm_source": "google",
+      "message": "Interested in the enterprise plan"
+    },
+    {
+      "formId": "F-5045",
+      "name": "Dev Diaz",
+      "email": "dev.diaz440@globex.example",
+      "phone": "(895) 235-4087",
+      "company": "Globex",
+      "consent": true,
+      "utm_source": "expo2025",
+      "message": "Need a quote for 40 seats"
+    },
+    {
+      "formId": "F-5014",
+      "name": "Tia Tanaka",
+      "email": "tia.tanaka889@acme.example",
+      "phone": "839.654.4477",
+      "company": "Initech",
+      "consent": true,
+      "utm_source": "google",
+      "message": "Need a quote for 40 seats"
+    }
+  ]
+}

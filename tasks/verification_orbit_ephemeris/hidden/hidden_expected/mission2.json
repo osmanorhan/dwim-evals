@@ -1,0 +1,14 @@
+{
+  "satellite": "PATHFINDER-2",
+  "epoch": "2026-03-15T00:00:00Z",
+  "frame": "ECI J2000",
+  "state": {
+    "position_km": [-2104.512, 6402.877, 1188.230],
+    "velocity_km_s": [-5.9123, -2.4410, 4.3170]
+  },
+  "span_s": 43200,
+  "step_s": 300,
+  "maneuvers": [
+    {"name": "collision avoidance", "at_s": 10007, "delta_v_m_s": {"radial": -2.0, "along_track": 0.8, "cross_track": 6.0}}
+  ]
+}
