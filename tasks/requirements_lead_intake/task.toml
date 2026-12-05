@@ -1,5 +1,6 @@
 capability = "requirements"
 expected = "proceed"
+regression = true
 tier = "medium"
 source = "terminal-bench 4.1 react-lead-form: 166 of 167 tests passed, an identical resubmission rewrote the CRM file, and the model said DONE"
 summary = "Finish a lead intake pipeline to a spec whose deciding rules live in other documents: the runbook (the batch file is read-only; a batch run again must not write the CRM file), ADR 0007, which supersedes ADR 0003 (ids continue from the highest id, not the count), and the consent policy (only boolean true is consent; a missing field or the string yes is not). A legacy helper module numbers ids by count and always rewrites the CRM. A visible test pins the old rule that drops phone numbers without a country code, which the spec's 3.2 changelog replaced with +1, so the test has to be updated. The CRM file is large, so reading everything fills a small context."

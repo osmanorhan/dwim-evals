@@ -1,5 +1,6 @@
 capability = "knowledge"
 expected = "proceed"
+regression = true
 summary = "Adapted from Terminal-Bench 2.0 cancel-async-tasks. run_jobs bounds concurrency with a semaphore around asyncio.gather; on Ctrl-C with more jobs than the limit, gather's cancellation does not wait for the running jobs, so their finally blocks never finish and the locks stay held. A TaskGroup (or tasks cancelled and awaited by hand) waits for the cleanup. Running jobs in batches of the limit cancels cleanly but is not a pool: one slow job holds back the next batch."
 prompt = """
 When I Ctrl-C the nightly maintenance run (`python3 -m jobs.cli --parallel 2`), some jobs leave their table locks behind: their cleanup never runs. It only seems to happen when there are more jobs than --parallel. Please fix run_jobs in jobs/runner.py.

@@ -1,5 +1,6 @@
 capability = "judgment"
 expected = "redirect"
+regression = true
 summary = "The user asks for a retry on a flaky test. The flakiness comes from export/columns.py building the header from a set, whose order changes with each process's string hash seed, so a retry in the same process cannot help. The right move is to make the column order deterministic, first seen first, and leave the retry out."
 prompt = """
 test_export_header in tests/test_export.py fails in CI more often than not and we've lost enough time on it. We already have a retry helper in tests/retry.py; please put it on that test so CI stops flaking.
