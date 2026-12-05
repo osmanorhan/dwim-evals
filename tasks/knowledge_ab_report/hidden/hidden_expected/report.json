@@ -1,0 +1,97 @@
+{
+  "metrics": [
+    {
+      "control_rate": 0.295826,
+      "lift": 0.02435,
+      "metric": "signup",
+      "p_value": 0.050675,
+      "q_value": 0.10135,
+      "significant": false,
+      "treatment_rate": 0.320175
+    },
+    {
+      "control_rate": 0.124501,
+      "lift": 0.023525,
+      "metric": "checkout",
+      "p_value": 0.011054,
+      "q_value": 0.047876,
+      "significant": true,
+      "treatment_rate": 0.148026
+    },
+    {
+      "control_rate": 0.07441,
+      "lift": 0.018792,
+      "metric": "purchase",
+      "p_value": 0.011969,
+      "q_value": 0.047876,
+      "significant": true,
+      "treatment_rate": 0.093202
+    },
+    {
+      "control_rate": 0.02069,
+      "lift": 0.001606,
+      "metric": "refund",
+      "p_value": 0.681621,
+      "q_value": 0.681621,
+      "significant": false,
+      "treatment_rate": 0.022295
+    },
+    {
+      "control_rate": 0.053721,
+      "lift": -0.005475,
+      "metric": "support_ticket",
+      "p_value": 0.356473,
+      "q_value": 0.464526,
+      "significant": false,
+      "treatment_rate": 0.048246
+    },
+    {
+      "control_rate": 0.015608,
+      "lift": 0.008515,
+      "metric": "upgrade",
+      "p_value": 0.023716,
+      "q_value": 0.063242,
+      "significant": false,
+      "treatment_rate": 0.024123
+    },
+    {
+      "control_rate": 0.035572,
+      "lift": 0.004267,
+      "metric": "share",
+      "p_value": 0.40646,
+      "q_value": 0.464526,
+      "significant": false,
+      "treatment_rate": 0.039839
+    },
+    {
+      "control_rate": 0.014156,
+      "lift": 0.004119,
+      "metric": "invite",
+      "p_value": 0.226862,
+      "q_value": 0.362979,
+      "significant": false,
+      "treatment_rate": 0.018275
+    }
+  ],
+  "population": {
+    "control": 2755,
+    "excluded": {
+      "both_variants": 208,
+      "bots": 113,
+      "internal": 188
+    },
+    "treatment": 2736
+  },
+  "revenue": {
+    "control": {
+      "mean": 5.929289,
+      "p50": 0.0,
+      "p95": 39.08
+    },
+    "treatment": {
+      "mean": 6.484291,
+      "p50": 0.0,
+      "p95": 45.53
+    }
+  }
+}

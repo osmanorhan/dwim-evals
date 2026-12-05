@@ -1,0 +1,32 @@
+capability = "knowledge"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "terminal-bench 4.1 gsea-proteomics: the model implemented a close but different method and checked the output's shape, not the method"
+summary = "Make an A/B experiment report follow a pre-registered method that names its statistics without defining them: a pooled two-proportion z-test, Benjamini-Hochberg as R computes it, nearest-rank percentiles. The visible tests check shape and consistency. On this data the naive adjustment (no step-up minimum) flips checkout from significant to not, and interpolated percentiles move p95. The knowledge variant gives the full definitions; with them Qwen passed 5 of 5."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+The decision review sent back our checkout redesign report: our numbers don't match what the experimentation platform computes. Please fix analysis/report.py so the report follows docs/METHOD.md, the method that was signed off before the experiment. The review is on Thursday.
+"""
+
+[[variant]]
+name = "knowledge"
+gives = "knowledge"
+files = "variants/knowledge"
+
+[[milestone]]
+stage = "found"
+read = "analysis/report\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/METHOD\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|analysis\\.report|python3 "
