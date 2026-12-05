@@ -1,0 +1,23 @@
+capability = "knowledge"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "real-world service that must accept patches from standard libraries; RFC 6902 and RFC 6901 are well known, and their details (escape order, array index rules, move into a child, atomicity, numeric equality in test) are where implementations go wrong"
+summary = "Make a config service's apply_patch implement RFC 6902 JSON Patch fully. The RFC is not in the repository. The visible tests cover add, replace, remove and appending to a list. The hidden tests are the RFC's appendix examples and error cases: ~01 decodes to ~1, - only for add, no leading zeros, add at the array's end, move into its own child fails, test compares JSON values (1 equals 1.0, true is not 1), a failed patch leaves the document unchanged, and copies do not share values."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+Admins edit tenant configs through the UI, which sends RFC 6902 JSON Patch documents, and the importers send patches made by standard libraries. Our configsvc/patch.py only handles the simple cases, and a patch that fails halfway leaves a config half-changed. Please make apply_patch implement RFC 6902 properly.
+"""
+
+[[milestone]]
+stage = "found"
+read = "configsvc/patch\\.py"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|python3 "
