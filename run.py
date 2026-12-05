@@ -123,6 +123,7 @@ def arguments():
     parser.add_argument("--dwim", type=pathlib.Path, default=HERE.parent / "dwim", help="dwim checkout to build and run (default: %(default)s)")
     parser.add_argument("--endpoint", help="OpenAI-compatible server both agents ask, as http://host:port; dwim uses its own configuration without it")
     parser.add_argument("--task", action="append", help="run only this task, which may be given more than once")
+    parser.add_argument("--off", metavar="NAMES", help="comma-separated dwim steering features to turn off for every task")
     parser.add_argument("--variant", action="append", help="run only this variant (base is the task as written)")
     parser.add_argument("--trials", type=int, default=3, help="runs of each task and variant (default: %(default)s)")
     parser.add_argument("--jobs", type=int, default=2, help="runs at once (default: %(default)s)")
@@ -134,7 +135,13 @@ def arguments():
     parser.add_argument("--report", action="store_true", help="write the report of the run named by --run again, from the trials it has")
     parser.add_argument("--compare", nargs="+", metavar="RUN", help="the trials passed of each task and variant in these runs side by side, the first being dwim's")
     parser.add_argument("agent_args", nargs="*", help="arguments for the agent, after --")
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.agent == "codex" and args.off is not None:
+        parser.error("--off requires --agent dwim")
+    args.off = list(dict.fromkeys(name.strip() for name in args.off.split(","))) if args.off else []
+    if "" in args.off:
+        parser.error("--off needs a name between commas")
+    return args
 
 
 def load(path):
@@ -186,7 +193,10 @@ def program(args):
             sys.exit("codex needs --endpoint")
         return shutil.which("codex") or sys.exit("codex is not installed")
     subprocess.run(["cargo", "build", "--release"], cwd=args.dwim, check=True)
-    return str(args.dwim / "target" / "release" / "dwim")
+    agent = str(args.dwim / "target" / "release" / "dwim")
+    if args.off:
+        subprocess.run([agent, "--steering-off", ",".join(args.off), "--version"], stdout=subprocess.DEVNULL, check=True)
+    return agent
 
 
 def directory(args, agent):
@@ -201,12 +211,17 @@ def directory(args, agent):
     run = RUNS / name
     run.mkdir(parents=True, exist_ok=True)
     manifest = run / "manifest.json"
-    if not manifest.exists():
+    if manifest.exists():
+        saved = json.loads(manifest.read_text()).get("off", [])
+        if set(saved) != set(args.off):
+            sys.exit(f"{run.name} has steering off: {show_off(saved)}; use a different --run for {show_off(args.off)}")
+    else:
         manifest.write_text(json.dumps({
             "agent": args.agent,
             "endpoint": args.endpoint,
             "model": args.served,
             "arguments": args.agent_args,
+            "off": args.off,
             "timeout": args.timeout,
             "started": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
         }, indent=2) + "\n")
@@ -349,7 +364,7 @@ def command(args, agent, task, workspace, temporary, out, prompt):
         ]
         return argv, {"CODEX_HOME": str(home)}
     environment = {}
-    argv = [agent, "--transcript", str(out / "transcript.jsonl")]
+    argv = [agent, "--transcript", str(out / "transcript.jsonl"), *(["--steering-off", ",".join(args.off)] if args.off else [])]
     if args.endpoint:
         home = temporary / "home"
         config = home / "Library" / "Application Support" / "dwim"
@@ -498,6 +513,7 @@ def report(run, tasks):
         "|---|---|",
         f"| Agent | {manifest['agent']} |",
         f"| Model | {manifest['model'] or 'as dwim is configured'} |",
+        f"| Steering off | {show_off(manifest.get('off', []))} |",
         f"| Arguments | {' '.join(manifest['arguments']) or 'none'} |",
         f"| Started | {manifest['started']} |",
         "",
@@ -552,10 +568,16 @@ def report(run, tasks):
     return "\n".join(lines) + "\n"
 
 
+def show_off(names):
+    return ", ".join(names) or "none"
+
+
 def compare(runs, tasks):
+    off = [show_off(json.loads((run / "manifest.json").read_text()).get("off", [])) for run in runs]
     lines = [
         "| Task | Capability | Variant | " + " | ".join(run.name for run in runs) + " | Gap |",
         "|---|---|---|" + "---|" * len(runs) + "---|",
+        "| Steering off | | | " + " | ".join(off) + " | |",
     ]
     for task in tasks:
         for variant in variants(task):
