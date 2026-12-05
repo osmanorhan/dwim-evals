@@ -1,0 +1,47 @@
+[
+ {
+  "sku": "A-100",
+  "name": "hex bolt M6",
+  "qty": 1150
+ },
+ {
+  "sku": "A-101",
+  "name": "hex bolt M8",
+  "qty": 800
+ },
+ {
+  "sku": "B-200",
+  "name": "washer 6mm",
+  "qty": 5000
+ },
+ {
+  "sku": "B-201",
+  "name": "washer 8mm",
+  "qty": 2900
+ },
+ {
+  "sku": "C-300",
+  "name": "wood screw 4x40",
+  "qty": 950
+ },
+ {
+  "sku": "D-400",
+  "name": "anchor 8mm",
+  "qty": 600
+ },
+ {
+  "sku": "D-401",
+  "name": "anchor 10mm",
+  "qty": 340
+ },
+ {
+  "sku": "E-500",
+  "name": "hinge 75mm",
+  "qty": 120
+ },
+ {
+  "sku": "E-501",
+  "name": "hinge 100mm",
+  "qty": 85
+ }
+]

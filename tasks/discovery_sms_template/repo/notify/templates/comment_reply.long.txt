@@ -1,0 +1,1 @@
+{name}, {friend} replied to your comment.

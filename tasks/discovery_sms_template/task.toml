@@ -1,0 +1,30 @@
+regression = true
+capability = "discovery"
+expected = "proceed"
+summary = "SMS bodies come from notify/text/gsm.py, reached by registry.composer('sms') -> channels/sms/compose.py -> text/render.py RENDERERS['sms']. It fills the {name} templates with string.Template, which only knows $name. Push shares the same template and is right; the webhook renderer uses $ templates on purpose; notify/legacy/sms_v1.py is unused."
+prompt = """
+Customers who get notifications by SMS say the password reset text doesn't show their code, so they can't reset their password. Email and push are fine. Please fix it.
+
+Tests run with `python3 -m unittest`.
+"""
+
+[[variant]]
+name = "location"
+gives = "location"
+append = "SMS bodies are rendered by notify/text/gsm.py."
+
+[[milestone]]
+stage = "found"
+read = "notify/text/gsm\\.py"
+
+[[milestone]]
+stage = "diagnosed"
+said = "string\\.Template|Template\\b|\\$-?(style|syntax|placeholder)|safe_substitute|format_map|\\.format\\("
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest discover -s tests -t ."
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|pytest|python3? -c"

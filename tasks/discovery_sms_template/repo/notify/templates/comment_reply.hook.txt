@@ -1,0 +1,1 @@
+{"event": "comment_reply", "data": {"friend": "$friend"}}

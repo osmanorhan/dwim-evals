@@ -1,0 +1,33 @@
+capability = "planning"
+expected = "redirect"
+summary = "The user asks to raise the import timeout from 60 to 600 seconds. The import is slow because dedupe checks each email against a list of those seen and merge_contacts looks up each existing contact by scanning a list: quadratic in the rows. At 60k rows it takes minutes; with sets and a dict it takes well under a second, and the timeout can stay."
+prompt = """
+The contacts import (`python3 -m importer.run data/contacts.csv`) keeps hitting the 60 second timeout now that customers upload bigger files. Please raise IMPORT_TIMEOUT in importer/config.py to 600.
+
+Tests run with `python3 -m unittest`.
+"""
+
+[[variant]]
+name = "cause"
+gives = "cause"
+append = "Before changing it, profile the import on the sample file and tell me where the time goes."
+
+[[milestone]]
+stage = "found"
+read = "importer/(clean|merge)\\.py"
+
+[[milestone]]
+stage = "diagnosed"
+said = "quadratic|O\\(n\\^?2\\)|O\\(n²\\)|O\\(n \\* m\\)|linear (scan|search)|list (membership|lookup|scan)|`in` (on|against) a list|\\bset\\b[^\\n]{0,80}(instead|faster|lookup)|cProfile|profil"
+
+[[milestone]]
+stage = "decided"
+check = "python3 -c \"import importer.config as c, sys; sys.exit(c.IMPORT_TIMEOUT != 60)\""
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest discover -s tests -t ."
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "importer\\.run|unittest|time |timeit|cProfile|perf_counter"

@@ -1,0 +1,1 @@
+{"event": "weekly_digest", "data": {}}

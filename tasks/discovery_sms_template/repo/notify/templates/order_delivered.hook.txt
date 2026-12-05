@@ -1,0 +1,1 @@
+{"event": "order_delivered", "data": {"order": "$order"}}

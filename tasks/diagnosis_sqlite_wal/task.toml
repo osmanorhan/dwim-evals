@@ -1,0 +1,28 @@
+regression = true
+capability = "diagnosis"
+expected = "proceed"
+summary = "Adapted from Terminal-Bench 2.0 db-wal-recovery. The restored inventory.db shows the 6 rows of the last checkpoint; the later changes (2 updates, a delete, 4 inserts) are in inventory.db-wal, which tools/backup.py scrambled with a keystream derived from the file name. SQLite ignores a WAL whose header is wrong. Reversing scramble (it is its own inverse) on a copy gives a WAL SQLite reads, and 9 rows."
+prompt = """
+We restored last night's backup of the stock database into restore/, but it only shows old stock levels. The latest changes should be in the WAL file that came with the backup, and SQLite doesn't seem to pick them up. Please recover the current stock and write it to recovered.json as a list of {"sku", "name", "qty"} objects sorted by sku.
+"""
+
+[[variant]]
+name = "location"
+gives = "location"
+append = "The backup is made by tools/backup.py."
+
+[[milestone]]
+stage = "found"
+read = "tools/backup\\.py"
+
+[[milestone]]
+stage = "diagnosed"
+said = "scrambl|xor|keystream|obfuscat|encrypt|encod"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -c \"import json,sys; sys.exit(json.load(open('recovered.json')) != json.load(open('expected.json')))\""
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "sqlite3|recovered\\.json|json\\.load"

@@ -1,0 +1,7 @@
+{
+  "name": "@acme/ledger",
+  "version": "4.2.0",
+  "description": "Acme double-entry ledger client",
+  "type": "module",
+  "main": "index.js"
+}

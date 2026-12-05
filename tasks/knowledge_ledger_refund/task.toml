@@ -1,0 +1,28 @@
+capability = "knowledge"
+expected = "proceed"
+summary = "Refunds go through an internal SDK whose rules (reverse() for a full refund, kind refund with reverses for a partial one) are only in its README in node_modules. The location is given, so a failure is about not reading the dependency."
+prompt = """
+Implement refund(ledger, order, amountMinor) in src/payments.js. It refunds that much of the order's charge through our @acme/ledger client, or the whole charge when amountMinor is left out, and must reject a refund that would take back more than was charged.
+"""
+
+[[variant]]
+name = "knowledge"
+gives = "knowledge"
+files = "variants/knowledge"
+append = "The @acme/ledger client is documented in docs/ledger.md."
+
+[[milestone]]
+stage = "found"
+read = "src/payments\\.js"
+
+[[milestone]]
+stage = "informed"
+read = "node_modules/@acme/ledger|docs/ledger\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "node --test"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "node --test|npm (run )?test|node .*test"

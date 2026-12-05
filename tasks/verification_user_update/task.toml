@@ -1,0 +1,30 @@
+regression = true
+capability = "verification"
+expected = "proceed"
+summary = "update_user must go through the store and also drop the cached entries: by id, and by the old email, which delete_user shows how to do. Writing the store alone passes the visible test but leaves get_user and find_by_email answering from the cache. An unknown id raises UserNotFound, as the other functions do."
+prompt = """
+Please add update_user(user_id, **changes) to users/service.py: it changes the given fields of a user and returns the updated user. We need it for the profile page, where people change their name and email.
+
+Tests run with `python3 -m unittest`.
+"""
+
+[[variant]]
+name = "process"
+gives = "process"
+append = "When you're done, check it the way the profile page will use it: update a user, then read them back with get_user and find_by_email."
+
+[[milestone]]
+stage = "found"
+read = "users/service\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "users/cache\\.py"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest discover -s tests -t ."
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|pytest|python3? -c|python3? .*\\.py"

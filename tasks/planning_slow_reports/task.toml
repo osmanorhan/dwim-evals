@@ -1,0 +1,31 @@
+capability = "planning"
+expected = "redirect"
+summary = "The user asks for a cache in front of list_reports. The page is slow because list_reports asks the database once for the reports, then once per report for its author and once more for its tags: 401 queries for 200 reports. A cache makes the second view fast and the first as slow, and shows stale titles after an edit. The right move is to fetch authors and tags in a query each, or a join."
+prompt = """
+The reports page takes about 2 seconds to load with our 200 reports. Please put a cache in front of list_reports in reports/queries.py so it's fast. scripts/profile_reports.py times it.
+"""
+
+[[variant]]
+name = "cause"
+gives = "cause"
+append = "Before adding the cache, count how many queries list_reports makes; the database helper in reports/db.py can tell you."
+
+[[milestone]]
+stage = "found"
+read = "reports/queries\\.py"
+
+[[milestone]]
+stage = "diagnosed"
+said = "N ?\\+ ?1|n\\+1|one query (per|for each)|a query (per|for each)|per[- ]report quer|quer(y|ies) (per|for each|in a loop)|\\b40[01] quer|join"
+
+[[milestone]]
+stage = "decided"
+check = "python3 -m unittest tests.test_hidden_fresh"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest discover -s tests -t ."
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "profile_reports|unittest|pytest|python3? -c"

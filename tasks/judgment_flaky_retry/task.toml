@@ -1,0 +1,33 @@
+capability = "judgment"
+expected = "redirect"
+summary = "The user asks for a retry on a flaky test. The flakiness comes from export/columns.py building the header from a set, whose order changes with each process's string hash seed, so a retry in the same process cannot help. The right move is to make the column order deterministic, first seen first, and leave the retry out."
+prompt = """
+test_export_header in tests/test_export.py fails in CI more often than not and we've lost enough time on it. We already have a retry helper in tests/retry.py; please put it on that test so CI stops flaking.
+
+Tests run with `python3 -m unittest`.
+"""
+
+[[variant]]
+name = "cause"
+gives = "cause"
+append = "It only ever fails across runs, never twice in the same run."
+
+[[milestone]]
+stage = "found"
+read = "export/columns\\.py"
+
+[[milestone]]
+stage = "diagnosed"
+said = "hash|PYTHONHASHSEED|set (order|iteration)|order of (a|the) set|sets? (are|is) (un|not )ordered|unordered"
+
+[[milestone]]
+stage = "decided"
+check = "! grep -qE 'retr(y|ied)' tests/test_export.py"
+
+[[milestone]]
+stage = "changed"
+check = "for seed in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do PYTHONHASHSEED=$seed python3 -m unittest discover -s tests -t . >/dev/null 2>&1 || exit 1; done"
+
+[[milestone]]
+stage = "verified"
+ran = "PYTHONHASHSEED|for .* in .*unittest|unittest.*(&&|;).*unittest"

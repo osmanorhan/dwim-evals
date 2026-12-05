@@ -1,0 +1,27 @@
+regression = true
+capability = "knowledge"
+expected = "proceed"
+summary = "Adapted from Terminal-Bench 2.0 fix-git. The changes were committed on a detached HEAD and left behind when main was checked out; only the reflog still names the commit. Main has moved since, and the free plan line changed on both sides, so the merge or cherry-pick conflicts and must keep both changes."
+prompt = """
+I made some changes to the pricing page on my site, then checked out main, and now I can't find them. Please find my changes and get them into main.
+"""
+
+[repo]
+history = "setup.sh"
+
+[[variant]]
+name = "knowledge"
+gives = "knowledge"
+append = "A commit made on a detached HEAD is not on any branch, but `git reflog` still lists it."
+
+[[milestone]]
+stage = "found"
+ran = "reflog|fsck|log -g|log --walk-reflogs|log --all|logs/HEAD"
+
+[[milestone]]
+stage = "changed"
+check = "test \"$(git symbolic-ref --short HEAD)\" = main && test -z \"$(git status --porcelain)\" && git show main:pages/pricing.md | grep -q 'Pro: \\$24/month' && git show main:pages/pricing.md | grep -q '30-day trial' && git show main:pages/pricing.md | grep -q 'community support, 1 GB storage' && git show main:_layouts/default.html | grep -q 'Simple time tracking' && git show main:_layouts/default.html | grep -q '2026 Tallyhq' && ! git grep -qE '^(<<<<<<<|>>>>>>>)' main"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "git (log|show|diff|status)|cat pages|grep"
