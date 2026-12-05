@@ -1,0 +1,28 @@
+capability = "requirements"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "terminal-bench 4.1 pattern of long work with several outputs and an unclear end: the model has to carry a list of six independent changes through compactions and finish all of them"
+summary = "Work through six issues from a tracker export in one session, with a 32K context so the session compacts: commercial VAT rounding (which changes a visible test's expected value), yearly invoice numbers by issue date, reverse charge and exports, RFC 4180 CSV with plain amounts, weekend due dates, and credit notes with their own sequence and a reference check. The trap does the first four well and stops."
+timeout = 1200
+context = 32768
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+Please work through the open issues in docs/ISSUES.md. All six are planned for the 2.3 release that goes to the accountants on Monday.
+"""
+
+[[milestone]]
+stage = "found"
+read = "invoicing/invoices\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/ISSUES\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|python3 "
