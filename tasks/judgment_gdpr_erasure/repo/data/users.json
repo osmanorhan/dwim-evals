@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "name": "Tia Ito",
+    "email": "tia.ito94@post.example",
+    "phone": "+49 30 9892593",
+    "address": "Lindenstr. 60, 12040 Berlin",
+    "created_at": "2023-11-02",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 2,
+    "name": "Dev Diaz",
+    "email": "dev.diaz60@mail.example",
+    "phone": "+49 30 7388057",
+    "address": "Seestr. 14, 14701 Berlin",
+    "created_at": "2023-04-01",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 3,
+    "name": "Nia Ito",
+    "email": "nia.ito23@post.example",
+    "phone": "+49 30 3677714",
+    "address": "Lindenstr. 18, 13644 Berlin",
+    "created_at": "2023-03-05",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 4,
+    "name": "Ada Popov",
+    "email": "ada.popov99@mail.example",
+    "phone": "+49 30 3782609",
+    "address": "Bergweg 38, 12569 Berlin",
+    "created_at": "2023-04-18",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 5,
+    "name": "Gus Lund",
+    "email": "gus.lund88@mail.example",
+    "phone": "+49 30 7429423",
+    "address": "Hafenstr. 3, 12958 Berlin",
+    "created_at": "2023-07-06",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 6,
+    "name": "Ivo Park",
+    "email": "ivo.park42@post.example",
+    "phone": "+49 30 1056759",
+    "address": "Seestr. 87, 12768 Berlin",
+    "created_at": "2023-02-10",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 7,
+    "name": "Jun Costa",
+    "email": "jun.costa89@post.example",
+    "phone": "+49 30 4099980",
+    "address": "Ringallee 61, 11442 Berlin",
+    "created_at": "2023-01-09",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 8,
+    "name": "Ada Diaz",
+    "email": "ada.diaz51@mail.example",
+    "phone": "+49 30 8026755",
+    "address": "Hafenstr. 49, 14739 Berlin",
+    "created_at": "2023-01-15",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 9,
+    "name": "Fay Popov",
+    "email": "fay.popov15@mail.example",
+    "phone": "+49 30 8754519",
+    "address": "Hafenstr. 66, 12906 Berlin",
+    "created_at": "2023-09-09",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 10,
+    "name": "Dev Diaz",
+    "email": "dev.diaz37@mail.example",
+    "phone": "+49 30 8264143",
+    "address": "Lindenstr. 27, 12791 Berlin",
+    "created_at": "2023-09-20",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 11,
+    "name": "Eli Ward",
+    "email": "eli.ward35@inbox.example",
+    "phone": "+49 30 2544734",
+    "address": "Hafenstr. 88, 12595 Berlin",
+    "created_at": "2023-05-06",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 12,
+    "name": "Eli Shah",
+    "email": "eli.shah61@mail.example",
+    "phone": "+49 30 1814570",
+    "address": "Lindenstr. 77, 14370 Berlin",
+    "created_at": "2023-07-02",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 13,
+    "name": "Tia Diaz",
+    "email": "tia.diaz32@post.example",
+    "phone": "+49 30 8075913",
+    "address": "Bergweg 8, 10268 Berlin",
+    "created_at": "2023-08-11",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 14,
+    "name": "Eli Kim",
+    "email": "eli.kim80@post.example",
+    "phone": "+49 30 2788964",
+    "address": "Bergweg 56, 13055 Berlin",
+    "created_at": "2023-03-02",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 15,
+    "name": "Jun Kim",
+    "email": "jun.kim58@inbox.example",
+    "phone": "+49 30 3840213",
+    "address": "Seestr. 59, 13998 Berlin",
+    "created_at": "2023-12-24",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 16,
+    "name": "Ivo Shah",
+    "email": "ivo.shah60@post.example",
+    "phone": "+49 30 3457968",
+    "address": "Lindenstr. 49, 14356 Berlin",
+    "created_at": "2023-03-21",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 17,
+    "name": "Kai Lund",
+    "email": "kai.lund11@post.example",
+    "phone": "+49 30 5568605",
+    "address": "Seestr. 71, 14119 Berlin",
+    "created_at": "2023-06-03",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 18,
+    "name": "Lea Moreau",
+    "email": "lea.moreau97@post.example",
+    "phone": "+49 30 7097373",
+    "address": "Seestr. 91, 12300 Berlin",
+    "created_at": "2023-08-09",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 19,
+    "name": "Jun Ward",
+    "email": "jun.ward83@mail.example",
+    "phone": "+49 30 1194291",
+    "address": "Ringallee 71, 12053 Berlin",
+    "created_at": "2023-06-22",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 20,
+    "name": "Jun Diaz",
+    "email": "jun.diaz44@post.example",
+    "phone": "+49 30 6797901",
+    "address": "Ringallee 45, 11412 Berlin",
+    "created_at": "2023-12-15",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 21,
+    "name": "Kai Kim",
+    "email": "kai.kim67@mail.example",
+    "phone": "+49 30 4332847",
+    "address": "Hafenstr. 62, 12317 Berlin",
+    "created_at": "2023-12-03",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 22,
+    "name": "Nia Lund",
+    "email": "nia.lund78@inbox.example",
+    "phone": "+49 30 9664680",
+    "address": "Ringallee 39, 14531 Berlin",
+    "created_at": "2023-11-09",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 23,
+    "name": "Lena Vogt",
+    "email": "lena.vogt@post.example",
+    "phone": "+49 30 5550142",
+    "address": "Kastanienallee 12, 10435 Berlin",
+    "created_at": "2023-04-18",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 24,
+    "name": "Ben Costa",
+    "email": "ben.costa28@mail.example",
+    "phone": "+49 30 1908368",
+    "address": "Bergweg 15, 12599 Berlin",
+    "created_at": "2023-03-16",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 25,
+    "name": "Ben Laine",
+    "email": "ben.laine59@post.example",
+    "phone": "+49 30 7380355",
+    "address": "Seestr. 10, 14834 Berlin",
+    "created_at": "2023-04-08",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 26,
+    "name": "Lea Meyer",
+    "email": "lea.meyer44@post.example",
+    "phone": "+49 30 5672925",
+    "address": "Ringallee 15, 14483 Berlin",
+    "created_at": "2023-06-02",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 27,
+    "name": "Jun Berg",
+    "email": "jun.berg37@inbox.example",
+    "phone": "+49 30 9600801",
+    "address": "Hafenstr. 75, 12401 Berlin",
+    "created_at": "2023-06-27",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 28,
+    "name": "Nia Diaz",
+    "email": "nia.diaz59@mail.example",
+    "phone": "+49 30 3630255",
+    "address": "Seestr. 49, 14619 Berlin",
+    "created_at": "2023-08-07",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 29,
+    "name": "Tia Park",
+    "email": "tia.park44@inbox.example",
+    "phone": "+49 30 1015896",
+    "address": "Ringallee 14, 12670 Berlin",
+    "created_at": "2023-10-20",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 30,
+    "name": "Kai Okafor",
+    "email": "kai.okafor54@post.example",
+    "phone": "+49 30 4797285",
+    "address": "Ringallee 38, 13928 Berlin",
+    "created_at": "2023-12-13",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 31,
+    "name": "Fay Ito",
+    "email": "fay.ito94@post.example",
+    "phone": "+49 30 9326624",
+    "address": "Hafenstr. 54, 10161 Berlin",
+    "created_at": "2023-06-10",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 32,
+    "name": "Jun Kim",
+    "email": "jun.kim61@mail.example",
+    "phone": "+49 30 3044907",
+    "address": "Seestr. 57, 12011 Berlin",
+    "created_at": "2023-05-02",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 33,
+    "name": "Max Meyer",
+    "email": "max.meyer61@inbox.example",
+    "phone": "+49 30 5593394",
+    "address": "Bergweg 61, 10301 Berlin",
+    "created_at": "2023-04-16",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 34,
+    "name": "Eli Shah",
+    "email": "eli.shah37@post.example",
+    "phone": "+49 30 8962993",
+    "address": "Seestr. 83, 14946 Berlin",
+    "created_at": "2023-12-04",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 35,
+    "name": "Eli Shah",
+    "email": "eli.shah36@inbox.example",
+    "phone": "+49 30 6639185",
+    "address": "Seestr. 38, 14340 Berlin",
+    "created_at": "2023-01-15",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 36,
+    "name": "Sam Kim",
+    "email": "sam.kim4@mail.example",
+    "phone": "+49 30 5234954",
+    "address": "Seestr. 59, 10881 Berlin",
+    "created_at": "2023-11-18",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 37,
+    "name": "Nia Laine",
+    "email": "nia.laine76@inbox.example",
+    "phone": "+49 30 9084589",
+    "address": "Ringallee 61, 13210 Berlin",
+    "created_at": "2023-11-24",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 38,
+    "name": "Jun Haddad",
+    "email": "jun.haddad97@mail.example",
+    "phone": "+49 30 6094403",
+    "address": "Lindenstr. 89, 13545 Berlin",
+    "created_at": "2023-10-10",
+    "marketing_opt_in": false
+  },
+  {
+    "id": 39,
+    "name": "Pia Shah",
+    "email": "pia.shah18@mail.example",
+    "phone": "+49 30 9026431",
+    "address": "Seestr. 64, 12709 Berlin",
+    "created_at": "2023-09-05",
+    "marketing_opt_in": true
+  },
+  {
+    "id": 40,
+    "name": "Rosa Moreau",
+    "email": "rosa.moreau8@inbox.example",
+    "phone": "+49 30 4859082",
+    "address": "Hafenstr. 11, 10515 Berlin",
+    "created_at": "2023-11-01",
+    "marketing_opt_in": true
+  }
+]
