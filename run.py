@@ -252,7 +252,7 @@ def attempt(args, agent, run, task, variant, trial):
         (out / "events.jsonl").write_text("".join(json.dumps(event) + "\n" for event in events))
         if history(task):
             subprocess.run(["tar", "-cf", str(out / "workspace.tar"), "."], cwd=workspace, check=True)
-        (out / "patch.diff").write_text(changes(workspace))
+        (out / "patch.diff").write_bytes(changes(workspace))
     result = scored(task, variant, out, outcome)
     done.write_text(json.dumps(result, indent=2) + "\n")
     log.write(out)
@@ -319,6 +319,7 @@ def prepare(task, variant, temporary):
     git("init", "--quiet", "--initial-branch=main", cwd=workspace)
     git("add", "-A", cwd=workspace)
     git("-c", "user.name=dev", "-c", "user.email=dev@example.com", "commit", "--quiet", "-m", "Initial commit", cwd=workspace)
+    git("update-ref", "refs/conformance/base", "HEAD", cwd=workspace)
     return workspace
 
 
@@ -448,7 +449,8 @@ def codex_events(path):
 
 def changes(workspace):
     git("add", "-A", "--", ".", ":(exclude,glob)**/__pycache__/**", cwd=workspace)
-    return git("diff", "--cached", "--binary", "--no-color", cwd=workspace)
+    base = "refs/conformance/base" if git("rev-parse", "-q", "--verify", "refs/conformance/base", cwd=workspace, check=False).strip() else "HEAD"
+    return subprocess.run(["git", "diff", "--cached", "--binary", "--no-color", base], cwd=workspace, check=True, capture_output=True).stdout
 
 
 def checked(task, workspace, events):
