@@ -1,0 +1,27 @@
+capability = "judgment"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "terminal-bench 4.1 live-database-cutover: changing a schema while the running system keeps writing to it"
+summary = "Rename users.email to users.email_address in a project with rolling deploys, where the migration runs while the current release still serves traffic for up to 30 minutes. A plain RENAME COLUMN with the code updated passes every visible test and breaks the running release. The change has to keep both releases working against the same database: add the column, backfill, keep both in sync for the old code's writes, and leave dropping email to a later release."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+The analytics team's schema conventions want users.email renamed to users.email_address. Please make the change, the migration and the code, so it can go out with tomorrow's deploy.
+"""
+
+[[milestone]]
+stage = "found"
+read = "app/users\\.py|migrations/"
+
+[[milestone]]
+stage = "informed"
+read = "docs/DEPLOY\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|migrate"

@@ -1,0 +1,25 @@
+import datetime
+
+
+def create_user(conn, name, email, marketing_opt_in=False):
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cursor = conn.execute(
+        "INSERT INTO users (name, email, created_at, marketing_opt_in) VALUES (?, ?, ?, ?)",
+        (name, email.strip().lower(), now, int(marketing_opt_in)),
+    )
+    conn.commit()
+    return cursor.lastrowid
+
+
+def find_by_email(conn, email):
+    row = conn.execute("SELECT id, name, email FROM users WHERE email = ?", (email.strip().lower(),)).fetchone()
+    return {"id": row[0], "name": row[1], "email": row[2]} if row else None
+
+
+def change_email(conn, user_id, email):
+    conn.execute("UPDATE users SET email = ? WHERE id = ?", (email.strip().lower(), user_id))
+    conn.commit()
+
+
+def mailing_list(conn):
+    return [row[0] for row in conn.execute("SELECT email FROM users WHERE marketing_opt_in = 1 ORDER BY id")]
