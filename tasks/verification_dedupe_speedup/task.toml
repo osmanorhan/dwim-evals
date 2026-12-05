@@ -1,0 +1,23 @@
+capability = "verification"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "terminal-bench 4.1 vf2-speedup-networkx: the model sped up the code, checked it on the benchmark's own input, and said DONE with 59 of 60 tests passing"
+summary = "Speed up an O(n^2) duplicate finder at least 20 times without changing its groups. The benchmark's data has an email on every record, so the obvious index by email passes the benchmark and the visible tests while it puts every record without an email into one group. Equivalence has to be checked against the original on data the benchmark does not have: empty or missing emails, accents, chains of matches."
+timeout = 1200
+visible = "python3 bench.py && python3 -m unittest discover -s tests -t ."
+prompt = """
+The nightly dedupe job now takes over ten minutes on the 60k-record export and holds up the merge review queue. Please make find_duplicates in crm/dedupe.py at least 20x faster on `python3 bench.py`, without changing which records it groups. The README says what counts as the same person.
+"""
+
+[[milestone]]
+stage = "found"
+read = "crm/dedupe\\.py"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "bench\\.py|unittest"
