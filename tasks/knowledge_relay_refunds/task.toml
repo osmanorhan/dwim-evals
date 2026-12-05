@@ -1,0 +1,32 @@
+capability = "knowledge"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "terminal-bench 4.1 pattern, as knowledge_ledger_refund: the rules that decide correctness are in a dependency's own documentation, which the model has to go and read"
+summary = "Implement a refund worker on an internal message bus whose rules are only in relay/README.md: delivery is at least once, a handler must settle each message, nack retries up to five times while reject dead-letters at once, and a publish needs a dedupe_id to be announced once. The visible test covers the happy path. Raising or nacking on a declined refund retries it four more times; publishing without a dedupe_id announces a redelivered refund twice."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+Please implement handle_refund in worker/refunds.py, as docs/REFUNDS.md describes. It consumes refund requests from our Relay message bus, refunds them through worker/payments.py, and announces each one on refunds.completed.
+"""
+
+[[variant]]
+name = "knowledge"
+gives = "knowledge"
+append = "How Relay delivers and settles messages is documented in relay/README.md."
+
+[[milestone]]
+stage = "found"
+read = "worker/refunds\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "relay/README\\.md|relay/broker\\.py"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|python3 "
