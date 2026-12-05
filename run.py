@@ -500,7 +500,7 @@ def first_missed(stages):
 
 
 def describe(result):
-    verdict = "passed" if result["passed"] else f"failed at {result['missed'] or 'a stage it met?'}"
+    verdict = "passed" if result["passed"] else (f"failed at {result['missed']}" if result["missed"] else "failed: out of time" if result["agent"] == "timed out" else "failed at a stage it met?")
     if result.get("false_done"):
         verdict += ", SAID DONE"
     return f"{verdict} ({result.get('ended', result['agent'])}, {result['seconds']}s, {result['calls']} calls, {result.get('compactions')} compactions)"
