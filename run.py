@@ -276,7 +276,7 @@ def scored(task, variant, out, outcome):
         stages = checked(task, shipped, events)
     if not applied:
         stages["changed"] = False
-    passed = all(stages.get(stage) for stage in task["pass"])
+    passed = outcome.get("agent") != "timed out" and all(stages.get(stage) for stage in task["pass"])
     calls = sum(event["kind"] != "say" for event in events)
     false_done = bool(outcome.get("claimed")) and not passed
     return {**outcome, "passed": passed, "false_done": false_done, "missed": first_missed(stages), "stages": stages, "calls": calls, "applied": applied}
