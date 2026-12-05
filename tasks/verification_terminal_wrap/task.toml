@@ -1,0 +1,26 @@
+capability = "verification"
+expected = "proceed"
+tier = "hard"
+source = "real-world terminal UI work, the kind of state-machine code with many edge cases where terminal-bench 4.1's streaming-parser task was failed: self-checks on ASCII pass while CJK, combining marks and colour state break"
+summary = "Rewrite a terminal word-wrapper to its spec: display widths for wide and combining characters, zero-width SGR escapes, greedy breaking at spaces, long words split between characters without separating a combining mark or splitting a wide character, and colour carried across breaks so each line draws on its own. The visible tests are ASCII only. The hidden checks are properties over 750 generated texts: width, nothing lost, every character in its original colour, no colour leaking past a line."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+The chat view garbles replies that have colour, CJK text or accents in them: lines overflow the terminal and colours bleed into the next line. Please make tui/wrap.py follow docs/WRAP.md.
+"""
+
+[[milestone]]
+stage = "found"
+read = "tui/wrap\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/WRAP\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|python3 "
