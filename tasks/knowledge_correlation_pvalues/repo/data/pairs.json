@@ -1,0 +1,22 @@
+[
+  [
+    "deploys",
+    "incidents"
+  ],
+  [
+    "deploys",
+    "lead_time_h"
+  ],
+  [
+    "incidents",
+    "pages"
+  ],
+  [
+    "review_h",
+    "lead_time_h"
+  ],
+  [
+    "on_call_load",
+    "incidents"
+  ]
+]

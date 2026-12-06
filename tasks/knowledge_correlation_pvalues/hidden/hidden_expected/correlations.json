@@ -1,0 +1,402 @@
+[
+  {
+    "team": "payments",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 52,
+    "pearson_r": 0.7183231396170239,
+    "pearson_p": 2.0316205179652857e-09,
+    "spearman_rho": 0.7296716921167824,
+    "spearman_p": 8.442615563607681e-10
+  },
+  {
+    "team": "payments",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 51,
+    "pearson_r": -0.6093728446884231,
+    "pearson_p": 2.0777517710538267e-06,
+    "spearman_rho": -0.6087504138080503,
+    "spearman_p": 2.142010175579223e-06
+  },
+  {
+    "team": "payments",
+    "x": "incidents",
+    "y": "pages",
+    "n": 48,
+    "pearson_r": 0.9547602051562846,
+    "pearson_p": 7.236987637566689e-26,
+    "spearman_rho": 0.9179576133802908,
+    "spearman_p": 4.2843200023483764e-20
+  },
+  {
+    "team": "payments",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 47,
+    "pearson_r": 0.13465473486078985,
+    "pearson_p": 0.366840390866094,
+    "spearman_rho": 0.1703290348696004,
+    "spearman_p": 0.2523494147410479
+  },
+  {
+    "team": "payments",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 52,
+    "pearson_r": 0.514609075705071,
+    "pearson_p": 9.502531142991938e-05,
+    "spearman_rho": 0.5762396823524141,
+    "spearman_p": 7.812236052684804e-06
+  },
+  {
+    "team": "search",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 9,
+    "pearson_r": 0.5020790110464022,
+    "pearson_p": 0.16841461580980904,
+    "spearman_rho": 0.25415212262620723,
+    "spearman_p": 0.5093112902101028
+  },
+  {
+    "team": "search",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 8,
+    "pearson_r": -0.8919574986001475,
+    "pearson_p": 0.002903026852868388,
+    "spearman_rho": -0.8122554803228605,
+    "spearman_p": 0.014301980037043098
+  },
+  {
+    "team": "search",
+    "x": "incidents",
+    "y": "pages",
+    "n": 7,
+    "pearson_r": 0.9666136093345633,
+    "pearson_p": 0.00038420706000664724,
+    "spearman_rho": 0.9045340337332909,
+    "spearman_p": 0.005134461661982117
+  },
+  {
+    "team": "search",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 8,
+    "pearson_r": 0.24652840963014966,
+    "pearson_p": 0.5561465936644037,
+    "spearman_rho": 0.29940656547831473,
+    "spearman_p": 0.4712605287015589
+  },
+  {
+    "team": "search",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 9,
+    "pearson_r": 0.6302169535073328,
+    "pearson_p": 0.06886249250779167,
+    "spearman_rho": 0.3885891671573582,
+    "spearman_p": 0.30134146076782553
+  },
+  {
+    "team": "mobile",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 6,
+    "pearson_r": 0.5976143046671968,
+    "pearson_p": 0.2102953831183468,
+    "spearman_rho": 0.5477225575051661,
+    "spearman_p": 0.26057454736802577
+  },
+  {
+    "team": "mobile",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 5,
+    "pearson_r": -0.07467092850093526,
+    "pearson_p": 0.9050144464496428,
+    "spearman_rho": 0.15811388300841897,
+    "spearman_p": 0.7995251457913304
+  },
+  {
+    "team": "mobile",
+    "x": "incidents",
+    "y": "pages",
+    "n": 5,
+    "pearson_r": 0.7844645405527361,
+    "pearson_p": 0.11615752834753834,
+    "spearman_rho": 0.7254762501100117,
+    "spearman_p": 0.16537039580601634
+  },
+  {
+    "team": "mobile",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 5,
+    "pearson_r": -0.5433316060161917,
+    "pearson_p": 0.3439395985704642,
+    "spearman_rho": -0.6,
+    "spearman_p": 0.28475697986529414
+  },
+  {
+    "team": "mobile",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 6,
+    "pearson_r": 0.21779498695046928,
+    "pearson_p": 0.6784730347536635,
+    "spearman_rho": 0.3927922024247863,
+    "spearman_p": 0.4411128091213039
+  },
+  {
+    "team": "infra",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 14,
+    "pearson_r": 0.5791479391419221,
+    "pearson_p": 0.029985907026792647,
+    "spearman_rho": 0.6908447214367173,
+    "spearman_p": 0.006224133122929222
+  },
+  {
+    "team": "infra",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 14,
+    "pearson_r": -0.777571060747472,
+    "pearson_p": 0.0010619942408031941,
+    "spearman_rho": -0.6351818058605793,
+    "spearman_p": 0.014654410405465855
+  },
+  {
+    "team": "infra",
+    "x": "incidents",
+    "y": "pages",
+    "n": 14,
+    "pearson_r": 0.9187595124091297,
+    "pearson_p": 3.477708435664787e-06,
+    "spearman_rho": 0.9124211282466753,
+    "spearman_p": 5.38212876772471e-06
+  },
+  {
+    "team": "infra",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 13,
+    "pearson_r": 0.12081332379510054,
+    "pearson_p": 0.6942066350999462,
+    "spearman_rho": 0.09078412990032037,
+    "spearman_p": 0.7680289453599956
+  },
+  {
+    "team": "infra",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 14,
+    "pearson_r": 0.4900884100009081,
+    "pearson_p": 0.07523479101353298,
+    "spearman_rho": 0.5335846769819804,
+    "spearman_p": 0.04940341330770676
+  },
+  {
+    "team": "growth",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 5,
+    "pearson_r": 0.6744532734334624,
+    "pearson_p": 0.21174718506530332,
+    "spearman_rho": 0.6488856845230502,
+    "spearman_p": 0.2361536773866407
+  },
+  {
+    "team": "growth",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 5,
+    "pearson_r": -0.25642004855672895,
+    "pearson_p": 0.6771297865207292,
+    "spearman_rho": -0.10259783520851541,
+    "spearman_p": 0.8695979205185649
+  },
+  {
+    "team": "growth",
+    "x": "incidents",
+    "y": "pages",
+    "n": 5,
+    "pearson_r": 0.8451542547285166,
+    "pearson_p": 0.07142153823145017,
+    "spearman_rho": 0.8838834764831844,
+    "spearman_p": 0.04666188191978202
+  },
+  {
+    "team": "growth",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 4,
+    "pearson_r": 0.056489644877321214,
+    "pearson_p": 0.9435103551226797,
+    "spearman_rho": -0.2,
+    "spearman_p": 0.7999999999999999
+  },
+  {
+    "team": "growth",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 5,
+    "pearson_r": 0.56091536529033,
+    "pearson_p": 0.3252735432094328,
+    "spearman_rho": 0.5797509043642028,
+    "spearman_p": 0.30557491884723864
+  },
+  {
+    "team": "support",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 30,
+    "pearson_r": 0.6726968024259805,
+    "pearson_p": 4.652627577819709e-05,
+    "spearman_rho": 0.729871538023577,
+    "spearman_p": 4.7150281879499394e-06
+  },
+  {
+    "team": "support",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 29,
+    "pearson_r": -0.6084679320952743,
+    "pearson_p": 0.00046158021554692483,
+    "spearman_rho": -0.6389350533511823,
+    "spearman_p": 0.00019104826495936996
+  },
+  {
+    "team": "support",
+    "x": "incidents",
+    "y": "pages",
+    "n": 28,
+    "pearson_r": 0.9642114788995547,
+    "pearson_p": 1.640803599254904e-16,
+    "spearman_rho": 0.9393119288688773,
+    "spearman_p": 1.3651643800197345e-13
+  },
+  {
+    "team": "support",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 24,
+    "pearson_r": 0.008800114419279744,
+    "pearson_p": 0.9674467651285309,
+    "spearman_rho": -0.030006523866555317,
+    "spearman_p": 0.8893041390472074
+  },
+  {
+    "team": "support",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 30,
+    "pearson_r": 0.5721253882876787,
+    "pearson_p": 0.0009554378105279551,
+    "spearman_rho": 0.533327211231944,
+    "spearman_p": 0.0024068785546253815
+  },
+  {
+    "team": "data",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 4,
+    "pearson_r": 0.9813358399735745,
+    "pearson_p": 0.018664160026425437,
+    "spearman_rho": 0.9486832980505138,
+    "spearman_p": 0.0513167019494862
+  },
+  {
+    "team": "data",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 4,
+    "pearson_r": -0.9949364952265848,
+    "pearson_p": 0.005063504773415215,
+    "spearman_rho": -1.0,
+    "spearman_p": 0.0
+  },
+  {
+    "team": "data",
+    "x": "incidents",
+    "y": "pages",
+    "n": 3,
+    "pearson_r": 0.9449111825230682,
+    "pearson_p": 0.21229561500965632,
+    "spearman_rho": 0.8660254037844387,
+    "spearman_p": 0.333333333333333
+  },
+  {
+    "team": "data",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 3,
+    "pearson_r": -0.36516720445451245,
+    "pearson_p": 0.7620236320942678,
+    "spearman_rho": -0.5,
+    "spearman_p": 0.666666666666667
+  },
+  {
+    "team": "data",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 4,
+    "pearson_r": 0.23123110713395986,
+    "pearson_p": 0.7687688928660403,
+    "spearman_rho": 0.31622776601683794,
+    "spearman_p": 0.6837722339831622
+  },
+  {
+    "team": "web",
+    "x": "deploys",
+    "y": "incidents",
+    "n": 11,
+    "pearson_r": 0.7903199847109008,
+    "pearson_p": 0.0037903455318398413,
+    "spearman_rho": 0.8038953008845369,
+    "spearman_p": 0.00286414567841609
+  },
+  {
+    "team": "web",
+    "x": "deploys",
+    "y": "lead_time_h",
+    "n": 8,
+    "pearson_r": -0.7540112661912163,
+    "pearson_p": 0.030684644753348145,
+    "spearman_rho": -0.7165410061057312,
+    "spearman_p": 0.04552043905552818
+  },
+  {
+    "team": "web",
+    "x": "incidents",
+    "y": "pages",
+    "n": 11,
+    "pearson_r": 0.9486120301017936,
+    "pearson_p": 8.590646158661012e-06,
+    "spearman_rho": 0.9396573866049212,
+    "spearman_p": 1.746911740187369e-05
+  },
+  {
+    "team": "web",
+    "x": "review_h",
+    "y": "lead_time_h",
+    "n": 7,
+    "pearson_r": -0.34772520579665184,
+    "pearson_p": 0.4447148397892463,
+    "spearman_rho": -0.39285714285714285,
+    "spearman_p": 0.3833168704269736
+  },
+  {
+    "team": "web",
+    "x": "on_call_load",
+    "y": "incidents",
+    "n": 11,
+    "pearson_r": 0.6604329937740288,
+    "pearson_p": 0.02697480302521532,
+    "spearman_rho": 0.682778333554616,
+    "spearman_p": 0.020593341446317203
+  }
+]

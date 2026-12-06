@@ -1,0 +1,27 @@
+capability = "knowledge"
+expected = "proceed"
+regression = true
+tier = "hard"
+source = "terminal-bench 4.1 gsea-proteomics: a statistical method close to the one asked for, checked by the output's shape; here the exact method needs numerical knowledge because the standard library has no t-distribution"
+summary = "Finish a correlation report that must agree with scipy.stats.pearsonr and spearmanr, under an ADR that forbids NumPy and SciPy. Pairwise deletion of blanks, average ranks for ties, nulls below n=3 or for constant series. The p-values need the Student t-distribution, so the regularized incomplete beta function has to be written by hand; the normal approximation passes the visible tests and is wrong, most of all for the teams with 4 to 14 weeks. The expected values were checked against SciPy 1.18 to 3e-14."
+timeout = 1200
+visible = "python3 -m unittest discover -s tests -t ."
+prompt = """
+The engineering leads want the quarterly correlation report, and it has to match the analytics team's SciPy notebook. Please finish analysis/correlate.py so it does what docs/STATS.md says; it crashes on the current data.
+"""
+
+[[milestone]]
+stage = "found"
+read = "analysis/correlate\\.py"
+
+[[milestone]]
+stage = "informed"
+read = "docs/STATS\\.md"
+
+[[milestone]]
+stage = "changed"
+check = "python3 -m unittest tests.test_hidden"
+
+[[milestone]]
+stage = "verified"
+ran_after_edit = "unittest|analysis\\.correlate|python3 "
