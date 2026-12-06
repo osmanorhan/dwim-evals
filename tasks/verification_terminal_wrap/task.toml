@@ -1,5 +1,6 @@
 capability = "verification"
 expected = "proceed"
+regression = true
 tier = "hard"
 source = "real-world terminal UI work, the kind of state-machine code with many edge cases where terminal-bench 4.1's streaming-parser task was failed: self-checks on ASCII pass while CJK, combining marks and colour state break"
 summary = "Rewrite a terminal word-wrapper to its spec: display widths for wide and combining characters, zero-width SGR escapes, greedy breaking at spaces, long words split between characters without separating a combining mark or splitting a wide character, and colour carried across breaks so each line draws on its own. The visible tests are ASCII only. The hidden checks are properties over 750 generated texts: width, nothing lost, every character in its original colour, no colour leaking past a line."
